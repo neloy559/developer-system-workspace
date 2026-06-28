@@ -1,0 +1,802 @@
+     1→  1800→3. JavaScript.info
+     2→  1801→https://javascript.info/
+     3→  1802→4. ECMAScript Language Specification
+     4→  1803→https://tc39.es/ecma262/
+     5→  1804→5. MDN DOM Manipulation
+     6→  1805→https://developer.mozilla.org/en-US/docs/Web/API/Document_Object_Model
+     7→  1806→6. MDN Events Reference
+     8→  1807→https://developer.mozilla.org/en-US/docs/Web/Events
+     9→  1808→React: Summoning
+    10→  1809→Your First Companion
+    11→  1810→Arc 1: The Awakening — Gate 3 of 46
+    12→  1811→Rank: E → D · +200 XP · Skill: Component Architect
+    13→  1812→ure
+    14→  1813→The Developer System · Solo Leveling Style · All Content Verified Against Official Docs
+    15→  1814→React: Summoning Your First Companion AI-Driven Full Stack Web Dev
+    16→  1815→Page 2
+    17→  1816→Table of Contents
+    18→  1817→1. A New Gate Opens — The Summoning
+    19→  1818→2. What is React?
+    20→  1819→3. JSX — HTML Meets JavaScript
+    21→  1820→4. Components — Your Shadows
+    22→  1821→5. Props — Passing Information
+    23→  1822→6. State — The Memory System
+    24→  1823→7. useEffect — Side Effects
+    25→  1824→8. Handling Events & Conditional Rendering
+    26→  1825→9. Lists & Keys
+    27→  1826→10. Setting Up Your First React Project
+    28→  1827→11. Your Quest: Build a Hunter Dashboard
+    29→  1828→ THE SYSTEM SAYS
+    30→  1829→"You have mastered HTML, CSS, and JavaScript. Now it is time to summon your first companion.
+    31→  1830→React is not just a library — it is a contract between you and the UI. When state changes, React
+    32→  1831→rebuilds reality." — The Developer System
+    33→  1832→1. A New Gate Opens — The Summoning
+    34→  1833→ SYSTEM NOTIFICATION
+    35→  1834→NEW QUEST AVAILABLE
+    36→  1835→Quest: Master React Fundamentals
+    37→  1836→Reward: +200 Developer XP
+    38→  1837→Rank Required: E
+    39→  1838→Skill to Unlock: Component Architecture
+    40→  1839→Proceed? (Y/N)
+    41→  1840→Like a shadow soldier responding to the Shadow Monarch's call, React components respond to state
+    42→  1841→changes. When you tell React something changed, it rebuilds that part of the UI automatically.
+    43→  1842→2. What is React?
+    44→  1843→React is a JavaScript library created by Meta (Facebook) in 2013. It is used for building user interfaces,
+    45→  1844→especially single-page applications where the UI updates dynamically without page reloads.
+    46→  1845→Feature Description
+    47→  1846→Component-Based UI is built from small, reusable pieces
+    48→  1847→Virtual DOM Efficiently updates only what changed
+    49→  1848→Declarative You describe WHAT the UI should look like
+    50→  1849→Unidirectional Data Data flows parent → child via props
+    51→  1850→Hooks Use state and lifecycle in functional components
+    52→  1851→React: Summoning Your First Companion AI-Driven Full Stack Web Dev
+    53→  1852→Page 3
+    54→  1853→3. JSX — HTML Meets JavaScript
+    55→  1854→JSX is a syntax extension that looks like HTML but is actually JavaScript. It gets compiled to regular
+    56→  1855→JavaScript function calls.
+    57→  1856→// JSX — looks like HTML, works like JS
+    58→  1857→const element = (
+    59→  1858→<div className="hunter-card">
+    60→  1859→<h1>Sung Jin-Woo</h1>
+    61→  1860→<p>Level: 99</p>
+    62→  1861→<p>Rank: S</p>
+    63→  1862→</div>
+    64→  1863→);
+    65→  1864→// It compiles to:
+    66→  1865→const element = React.createElement(
+    67→  1866→"div",
+    68→  1867→{ className: "hunter-card" },
+    69→  1868→React.createElement("h1", null, "Sung Jin-Woo"),
+    70→  1869→React.createElement("p", null, "Level: 99"),
+    71→  1870→React.createElement("p", null, "Rank: S")
+    72→  1871→);
+    73→  1872→ SYSTEM NOTIFICATION
+    74→  1873→JSX RULES
+    75→  1874→1. Must return a single root element (use fragment if needed)
+    76→  1875→2. All tags must be closed (self-closing: tag /)
+    77→  1876→3. className instead of class
+    78→  1877→4. JavaScript expressions use curly braces: {variable}
+    79→  1878→4. Components — Your Shadows
+    80→  1879→ THE SYSTEM SAYS
+    81→  1880→"Every shadow soldier is a piece of your power given form. Every React component is a piece of your
+    82→  1881→UI given form. Create them wisely, and they will fight for you in every render." — The System
+    83→  1882→React: Summoning Your First Companion AI-Driven Full Stack Web Dev
+    84→  1883→Page 4
+    85→  1884→// HunterCard.jsx — A functional component
+    86→  1885→function HunterCard({ name, level, rank }) {
+    87→  1886→return (
+    88→  1887→<div className="hunter-card">
+    89→  1888→<h2>{name}</h2>
+    90→  1889→<p>Level: {level}</p>
+    91→  1890→<span className={`rank rank-${rank.toLowerCase()}`}>
+    92→  1891→{rank}-Rank
+    93→  1892→</span>
+    94→  1893→</div>
+    95→  1894→);
+    96→  1895→}
+    97→  1896→// Using the component
+    98→  1897→function App() {
+    99→  1898→return (
+   100→  1899→<div>
+   101→  1900→<HunterCard name="Sung Jin-Woo" level={99} rank="S" />
+   102→  1901→<HunterCard name="Cha Hae-In" level={85} rank="A" />
+   103→  1902→</div>
+   104→  1903→);
+   105→  1904→}
+   106→  1905→5. Props — Passing Information
+   107→  1906→Props (properties) are how data flows from parent to child components. They are read-only — a child
+   108→  1907→component cannot modify its own props.
+   109→  1908→// Parent passes props
+   110→  1909→<HunterCard name="Jin-Woo" level={99} />
+   111→  1910→// Child receives props
+   112→  1911→function HunterCard({ name, level }) {
+   113→  1912→return <div>{name} — Level {level}</div>;
+   114→  1913→}
+   115→  1914→// Default props
+   116→  1915→function HunterCard({ name, level = 1, rank = "F" }) {
+   117→  1916→return (
+   118→  1917→<div>
+   119→  1918→<h3>{name}</h3>
+   120→  1919→<p>Lv.{level} — {rank}-Rank</p>
+   121→  1920→</div>
+   122→  1921→);
+   123→  1922→}
+   124→  1923→6. State — The Memory System
+   125→  1924→State is data that belongs to a component and changes over time. When state changes, React re-renders
+   126→  1925→the component.
+   127→  1926→React: Summoning Your First Companion AI-Driven Full Stack Web Dev
+   128→  1927→Page 5
+   129→  1928→import { useState } from "react";
+   130→  1929→function HunterCounter() {
+   131→  1930→const [count, setCount] = useState(0);
+   132→  1931→return (
+   133→  1932→<div>
+   134→  1933→<p>Monsters Defeated: {count}</p>
+   135→  1934→<button onClick={() => setCount(count + 1)}>
+   136→  1935→Attack!
+   137→  1936→</button>
+   138→  1937→<button onClick={() => setCount(0)}>
+   139→  1938→Reset
+   140→  1939→</button>
+   141→  1940→</div>
+   142→  1941→);
+   143→  1942→}
+   144→  1943→ BOSS FIGHT
+   145→  1944→BOSS FIGHT: State rules:
+   146→  1945→1. Never modify state directly (use the setter function)
+   147→  1946→2. State updates are asynchronous — the new value is available on next render
+   148→  1947→3. When updating based on previous state, use the callback form: setCount(prev => prev + 1)
+   149→  1948→7. useEffect — Side Effects
+   150→  1949→useEffect lets you perform side effects in functional components — API calls, subscriptions, timers, and
+   151→  1950→more.
+   152→  1951→import { useState, useEffect } from "react";
+   153→  1952→function HunterProfile({ hunterId }) {
+   154→  1953→const [hunter, setHunter] = useState(null);
+   155→  1954→useEffect(() => {
+   156→  1955→// Runs after every render
+   157→  1956→fetch(`/api/hunters/${hunterId}`)
+   158→  1957→.then(res => res.json())
+   159→  1958→.then(data => setHunter(data));
+   160→  1959→}, [hunterId]); // Only re-runs if hunterId changes
+   161→  1960→if (!hunter) return <p>Loading...</p>;
+   162→  1961→return <h1>{hunter.name}</h1>;
+   163→  1962→}
+   164→  1963→Dependency Array Behavior
+   165→  1964→Not provided Runs after EVERY render
+   166→  1965→Empty array [] Runs ONCE after first render
+   167→  1966→[value1, value2] Runs when any dependency changes
+   168→  1967→8. Handling Events & Conditional Rendering
+   169→  1968→React: Summoning Your First Companion AI-Driven Full Stack Web Dev
+   170→  1969→Page 6
+   171→  1970→// Event handling
+   172→  1971→function AttackButton() {
+   173→  1972→const handleClick = () => {
+   174→  1973→console.log("Attack!");
+   175→  1974→};
+   176→  1975→return <button onClick={handleClick}>Attack</button>;
+   177→  1976→}
+   178→  1977→// Conditional rendering
+   179→  1978→function HunterStatus({ hunter }) {
+   180→  1979→if (!hunter) return <p>No hunter selected</p>;
+   181→  1980→return (
+   182→  1981→<div>
+   183→  1982→<h2>{hunter.name}</h2>
+   184→  1983→{hunter.level >= 50 ? (
+   185→  1984→<span className="elite">Elite Hunter</span>
+   186→  1985→) : (
+   187→  1986→<span className="rookie">Rookie Hunter</span>
+   188→  1987→)}
+   189→  1988→</div>
+   190→  1989→);
+   191→  1990→}
+   192→  1991→9. Lists & Keys
+   193→  1992→function ShadowArmy({ soldiers }) {
+   194→  1993→return (
+   195→  1994→<ul>
+   196→  1995→{soldiers.map((soldier, index) => (
+   197→  1996→<li key={soldier.id || index}>
+   198→  1997→{soldier.name} — Level {soldier.level}
+   199→  1998→</li>
+   200→  1999→))}
+   201→  2000→</ul>
+   202→  2001→);
+   203→  2002→}
+   204→  2003→ SYSTEM NOTIFICATION
+   205→  2004→KEY RULES
+   206→  2005→1. Keys must be unique among siblings
+   207→  2006→2. Use stable IDs, not array indices
+   208→  2007→3. Keys help React identify which items changed, added, or removed
+   209→  2008→10. Setting Up Your First React Project
+   210→  2009→Use Vite for the fastest setup:
+   211→  2010→# Create new project
+   212→  2011→npm create vite@latest my-app -- --template react
+   213→  2012→# Navigate into project
+   214→  2013→cd my-app
+   215→  2014→# Install dependencies
+   216→  2015→npm install
+   217→  2016→# Start dev server
+   218→  2017→npm run dev
+   219→  2018→React: Summoning Your First Companion AI-Driven Full Stack Web Dev
+   220→  2019→Page 7
+   221→  2020→11. Your Quest: Build a Hunter Dashboard
+   222→  2021→ BOSS FIGHT
+   223→  2022→BOSS FIGHT: Build a "Hunter Dashboard" with:
+   224→  2023→1. A HunterCard component showing name, level, rank
+   225→  2024→2. A list of hunters using .map()
+   226→  2025→3. A button to add new hunters (useState)
+   227→  2026→4. Conditional rendering for rank badges
+   228→  2027→5. A counter for total hunters
+   229→  2028→ SYSTEM NOTIFICATION
+   230→  2029→QUEST COMPLETE: React Fundamentals
+   231→  2030→+200 Developer XP
+   232→  2031→Skill Unlocked: Component Architecture
+   233→  2032→Rank: E → D
+   234→  2033→New Title: "Shadow Summoner"
+   235→  2034→Your first companion has been summoned.
+   236→  2035→The next Gate awaits: Next.js.
+   237→  2036→React: Summoning Your First Companion AI-Driven Full Stack Web Dev
+   238→  2037→Page 8
+   239→  2038→References & Official Sources
+   240→  2039→All information in this document has been verified against official documentation.
+   241→  2040→1. React Official Documentation
+   242→  2041→https://react.dev/
+   243→  2042→2. React Hooks Reference
+   244→  2043→https://react.dev/reference/react
+   245→  2044→3. React GitHub Repository
+   246→  2045→https://github.com/facebook/react
+   247→  2046→4. Vite Documentation
+   248→  2047→https://vitejs.dev/
+   249→  2048→5. MDN React Tutorial
+   250→  2049→https://developer.mozilla.org/en-US/docs/Learn/Tools_and_testing/Client-side_tools_frameworks/React_getting_sta
+   251→  2050→rted
+   252→  2051→Next.js: The
+   253→  2052→Shadow Monarch's Framework
+   254→  2053→Arc 1: The Awakening — Gate 4 of 46
+   255→  2054→Rank: D → C · +250 XP · Skill: Full-Stack React
+   256→  2055→The Developer System · Solo Leveling Style · All Content Verified Against Official Docs
+   257→  2056→Next.js: The Shadow Monarch's Framework AI-Driven Full Stack Web Dev
+   258→  2057→Page 2
+   259→  2058→Table of Contents
+   260→  2059→1. The Throne Room — Next.js Unveiled
+   261→  2060→2. Why Next.js?
+   262→  2061→3. Rendering Strategies — SSR, SSG, ISR
+   263→  2062→4. App Router & File-Based Routing
+   264→  2063→5. Server vs Client Components
+   265→  2064→6. Layouts, Loading, Error Boundaries
+   266→  2065→7. API Routes — Backend in Frontend
+   267→  2066→8. Image Optimization & Metadata
+   268→  2067→9. Middleware — Request Interceptors
+   269→  2068→10. Deploying to Vercel
+   270→  2069→11. Your Quest: Build a Full-Stack App
+   271→  2070→ THE SYSTEM SAYS
+   272→  2071→"React gave you the power to summon shadows. Next.js gives you the throne from which to
+   273→  2072→command them. Server and client, frontend and backend — all under one roof." — The Developer
+   274→  2073→System
+   275→  2074→1. The Throne Room — Next.js Unveiled
+   276→  2075→ SYSTEM NOTIFICATION
+   277→  2076→NEW QUEST AVAILABLE
+   278→  2077→Quest: Master Full-Stack Development with Next.js
+   279→  2078→Reward: +250 Developer XP
+   280→  2079→Rank Required: D
+   281→  2080→Skill to Unlock: Full-Stack React
+   282→  2081→Proceed? (Y/N)
+   283→  2082→2. Why Next.js?
+   284→  2083→Next.js is a React framework created by Vercel that adds server-side rendering, file-based routing, API
+   285→  2084→routes, and many other features out of the box.
+   286→  2085→Feature Next.js Plain React (Vite)
+   287→  2086→Rendering SSR + SSG + CSR CSR only
+   288→  2087→Routing File-based (App Router) Manual (React Router)
+   289→  2088→API Built-in API routes Needs separate backend
+   290→  2089→SSR Support Yes (server components) No
+   291→  2090→Image Optimization Built-in <Image> Manual
+   292→  2091→SEO Excellent (pre-rendering) Poor (SPA)
+   293→  2092→Deployment Vercel (optimized) Any static host
+   294→  2093→Next.js: The Shadow Monarch's Framework AI-Driven Full Stack Web Dev
+   295→  2094→Page 3
+   296→  2095→3. Rendering Strategies — SSR, SSG, ISR
+   297→  2096→Server-Side Rendering (SSR)
+   298→  2097→HTML is generated on the server for every request. Good for dynamic, personalized content.
+   299→  2098→// app/dashboard/page.tsx
+   300→  2099→export default async function Dashboard() {
+   301→  2100→const data = await fetch("https://api.example.com/data", {
+   302→  2101→cache: "no-store" // SSR — fresh data every request
+   303→  2102→});
+   304→  2103→const items = await data.json();
+   305→  2104→return (
+   306→  2105→<div>
+   307→  2106→<h1>Dashboard</h1>
+   308→  2107→{items.map(item => <p key={item.id}>{item.name}</p>)}
+   309→  2108→</div>
+   310→  2109→);
+   311→  2110→}
+   312→  2111→Static Site Generation (SSG)
+   313→  2112→HTML is generated at build time. Fast, but content is static until rebuilt.
+   314→  2113→// app/blog/[slug]/page.tsx
+   315→  2114→export async function generateStaticParams() {
+   316→  2115→const posts = await fetch("https://api.example.com/posts").then(r => r.json());
+   317→  2116→return posts.map(post => ({ slug: post.slug }));
+   318→  2117→}
+   319→  2118→export default async function BlogPost({ params }) {
+   320→  2119→const post = await fetch(`https://api.example.com/posts/${params.slug}`);
+   321→  2120→const data = await post.json();
+   322→  2121→return <article><h1>{data.title}</h1><p>{data.content}</p></article>;
+   323→  2122→}
+   324→  2123→Incremental Static Regeneration (ISR)
+   325→  2124→Pages are regenerated in the background after a set time interval. Best of both worlds.
+   326→  2125→// Revalidate every 60 seconds
+   327→  2126→const data = await fetch("https://api.example.com/products", {
+   328→  2127→next: { revalidate: 60 }
+   329→  2128→});
+   330→  2129→4. App Router & File-Based Routing
+   331→  2130→Next.js 13+ uses the App Router with the app/ directory. Every folder becomes a route.
+   332→  2131→File Route Purpose
+   333→  2132→app/page.tsx / Home page
+   334→  2133→app/about/page.tsx /about About page
+   335→  2134→app/blog/[slug]/page.tsx /blog/:slug Dynamic blog post
+   336→  2135→Next.js: The Shadow Monarch's Framework AI-Driven Full Stack Web Dev
+   337→  2136→Page 4
+   338→  2137→File Route Purpose
+   339→  2138→app/layout.tsx All routes Shared layout
+   340→  2139→app/loading.tsx All routes Loading UI
+   341→  2140→app/error.tsx All routes Error boundary
+   342→  2141→5. Server vs Client Components
+   343→  2142→ THE SYSTEM SAYS
+   344→  2143→"Server Components run on the server — they can access databases, read files, and keep secrets
+   345→  2144→safe. Client Components run in the browser — they handle interactivity, state, and events. Know
+   346→  2145→when to use each." — The System
+   347→  2146→// Server Component (default in App Router)
+   348→  2147→async function ServerComponent() {
+   349→  2148→const data = await db.query("SELECT * FROM hunters");
+   350→  2149→return <div>{data.map(h => <p key={h.id}>{h.name}</p>)}</div>;
+   351→  2150→}
+   352→  2151→"use client"; // Client Component
+   353→  2152→import { useState } from "react";
+   354→  2153→function ClientComponent() {
+   355→  2154→const [count, setCount] = useState(0);
+   356→  2155→return <button onClick={() => setCount(c => c + 1)}>Count: {count}</button>;
+   357→  2156→}
+   358→  2157→Aspect Server Component Client Component
+   359→  2158→Directive None (default) "use client"
+   360→  2159→State Cannot use useState/useEffect Can use all hooks
+   361→  2160→Data Access Direct DB/file access Must use API routes
+   362→  2161→Interactivity No event handlers Full interactivity
+   363→  2162→Bundle Size Not sent to client Sent to client
+   364→  2163→6. Layouts, Loading, Error Boundaries
+   365→  2164→Next.js: The Shadow Monarch's Framework AI-Driven Full Stack Web Dev
+   366→  2165→Page 5
+   367→  2166→// app/layout.tsx — wraps all pages
+   368→  2167→export default function RootLayout({ children }) {
+   369→  2168→return (
+   370→  2169→<html lang="en">
+   371→  2170→<body>
+   372→  2171→<nav>Navigation</nav>
+   373→  2172→{children}
+   374→  2173→<footer>Footer</footer>
+   375→  2174→</body>
+   376→  2175→</html>
+   377→  2176→);
+   378→  2177→}
+   379→  2178→// app/loading.tsx — shown while page loads
+   380→  2179→export default function Loading() {
+   381→  2180→return <div>Loading hunter data...</div>;
+   382→  2181→}
+   383→  2182→// app/error.tsx — catches errors
+   384→  2183→"use client";
+   385→  2184→export default function Error({ error, reset }) {
+   386→  2185→return (
+   387→  2186→<div>
+   388→  2187→<p>Something went wrong: {error.message}</p>
+   389→  2188→<button onClick={reset}>Try again</button>
+   390→  2189→</div>
+   391→  2190→);
+   392→  2191→}
+   393→  2192→7. API Routes — Backend in Frontend
+   394→  2193→// app/api/hunters/route.ts
+   395→  2194→import { NextResponse } from "next/server";
+   396→  2195→export async function GET() {
+   397→  2196→const hunters = await db.query("SELECT * FROM hunters");
+   398→  2197→return NextResponse.json(hunters);
+   399→  2198→}
+   400→  2199→export async function POST(request) {
+   401→  2200→const body = await request.json();
+   402→  2201→const result = await db.query(
+   403→  2202→"INSERT INTO hunters (name, level) VALUES ($1, $2)",
+   404→  2203→[body.name, body.level]
+   405→  2204→);
+   406→  2205→return NextResponse.json(result, { status: 201 });
+   407→  2206→}
+   408→  2207→8. Image Optimization & Metadata
+   409→  2208→Next.js: The Shadow Monarch's Framework AI-Driven Full Stack Web Dev
+   410→  2209→Page 6
+   411→  2210→// app/page.tsx
+   412→  2211→import Image from "next/image";
+   413→  2212→import type { Metadata } from "next";
+   414→  2213→export const metadata: Metadata = {
+   415→  2214→title: "Shadow Army Dashboard",
+   416→  2215→description: "Manage your shadow soldiers",
+   417→  2216→openGraph: {
+   418→  2217→title: "Shadow Army Dashboard",
+   419→  2218→images: ["/og-image.png"],
+   420→  2219→},
+   421→  2220→};
+   422→  2221→export default function Home() {
+   423→  2222→return (
+   424→  2223→<Image
+   425→  2224→src="/shadow-monarch.jpg"
+   426→  2225→alt="Shadow Monarch"
+   427→  2226→width={800}
+   428→  2227→height={600}
+   429→  2228→priority
+   430→  2229→/>
+   431→  2230→);
+   432→  2231→}
+   433→  2232→9. Middleware — Request Interceptors
+   434→  2233→// middleware.ts (root directory)
+   435→  2234→import { NextResponse } from "next/server";
+   436→  2235→export function middleware(request) {
+   437→  2236→const token = request.cookies.get("token");
+   438→  2237→if (!token && request.nextUrl.pathname.startsWith("/dashboard")) {
+   439→  2238→return NextResponse.redirect(new URL("/login", request.url));
+   440→  2239→}
+   441→  2240→return NextResponse.next();
+   442→  2241→}
+   443→  2242→export const config = {
+   444→  2243→matcher: ["/dashboard/:path*"],
+   445→  2244→};
+   446→  2245→10. Deploying to Vercel
+   447→  2246→# Install Vercel CLI
+   448→  2247→npm i -g vercel
+   449→  2248→# Deploy
+   450→  2249→vercel
+   451→  2250→# Deploy to production
+   452→  2251→vercel --prod
+   453→  2252→11. Your Quest: Build a Full-Stack App
+   454→  2253→Next.js: The Shadow Monarch's Framework AI-Driven Full Stack Web Dev
+   455→  2254→Page 7
+   456→  2255→ BOSS FIGHT
+   457→  2256→BOSS FIGHT: Build a "Hunter Guild" app with:
+   458→  2257→1. Server Component that fetches hunters from an API route
+   459→  2258→2. Client Component for adding new hunters
+   460→  2259→3. Dynamic routes for individual hunter profiles
+   461→  2260→4. Middleware for authentication
+   462→  2261→5. Deploy to Vercel
+   463→  2262→ SYSTEM NOTIFICATION
+   464→  2263→QUEST COMPLETE: Next.js Full-Stack Development
+   465→  2264→+250 Developer XP
+   466→  2265→Skill Unlocked: Full-Stack React
+   467→  2266→Rank: D → C
+   468→  2267→New Title: "Shadow Monarch"
+   469→  2268→You now command both frontend and backend.
+   470→  2269→The next Gate awaits: TypeScript.
+   471→  2270→Next.js: The Shadow Monarch's Framework AI-Driven Full Stack Web Dev
+   472→  2271→Page 8
+   473→  2272→References & Official Sources
+   474→  2273→All information in this document has been verified against official documentation.
+   475→  2274→1. Next.js Official Documentation
+   476→  2275→https://nextjs.org/docs
+   477→  2276→2. Next.js App Router
+   478→  2277→https://nextjs.org/docs/app
+   479→  2278→3. Next.js Learn Course
+   480→  2279→https://nextjs.org/learn
+   481→  2280→4. Vercel Deployment Docs
+   482→  2281→https://vercel.com/docs
+   483→  2282→5. Next.js GitHub Repository
+   484→  2283→https://github.com/vercel/next.js
+   485→  2284→TypeScript: The
+   486→  2285→System's Secret Language
+   487→  2286→Arc 1: The Awakening — Gate 5 of 46
+   488→  2287→Rank: D → C · +300 XP · Skill: Type Safety
+   489→  2288→The Developer System · Solo Leveling Style · All Content Verified Against Official Docs
+   490→  2289→TypeScript: The System's Secret Language AI-Driven Full Stack Web Dev
+   491→  2290→Page 2
+   492→  2291→Table of Contents
+   493→  2292→1. The System Speaks — TypeScript Unlocked
+   494→  2293→2. Why TypeScript?
+   495→  2294→3. Basic Types
+   496→  2295→4. Interfaces & Type Aliases
+   497→  2296→5. Generics — Adaptive Power
+   498→  2297→6. Union & Intersection Types
+   499→  2298→7. Type Narrowing
+   500→  2299→8. Utility Types
+   501→  2300→9. TypeScript with React
+   502→  2301→10. Your Quest: Type-Safe Application
+   503→  2302→ THE SYSTEM SAYS
+   504→  2303→"JavaScript is powerful, but unchecked power leads to chaos. TypeScript is the System's language
+   505→  2304→— it gives structure to chaos, type safety to flexibility, and predictability to the unpredictable." — The
+   506→  2305→Developer System
+   507→  2306→1. The System Speaks — TypeScript Unlocked
+   508→  2307→ SYSTEM NOTIFICATION
+   509→  2308→NEW QUEST AVAILABLE
+   510→  2309→Quest: Master TypeScript Fundamentals
+   511→  2310→Reward: +300 Developer XP
+   512→  2311→Rank Required: D
+   513→  2312→Skill to Unlock: Type Safety
+   514→  2313→Proceed? (Y/N)
+   515→  2314→2. Why TypeScript?
+   516→  2315→TypeScript is a superset of JavaScript developed by Microsoft. It adds static type checking to JavaScript,
+   517→  2316→catching errors at compile time rather than runtime.
+   518→  2317→Aspect JavaScript TypeScript
+   519→  2318→Type System Dynamic Static
+   520→  2319→Error Detection Runtime Compile-time
+   521→  2320→IDE Support Basic Excellent (autocomplete, refactoring)
+   522→  2321→Learning Curve Lower Higher initially
+   523→  2322→Code Clarity Comments for types Types ARE documentation
+   524→  2323→Refactoring Risky Safe and automated
+   525→  2324→Compilation Interpreted Compiled to JS
+   526→  2325→TypeScript: The System's Secret Language AI-Driven Full Stack Web Dev
+   527→  2326→Page 3
+   528→  2327→ SYSTEM NOTIFICATION
+   529→  2328→SYSTEM NOTE
+   530→  2329→TypeScript does NOT replace JavaScript — it enhances it.
+   531→  2330→Every valid JavaScript file is also a valid TypeScript file.
+   532→  2331→TypeScript compiles down to plain JavaScript for browsers.
+   533→  2332→3. Basic Types
+   534→  2333→// Primitives
+   535→  2334→let name: string = "Sung Jin-Woo";
+   536→  2335→let level: number = 99;
+   537→  2336→let isShadowMonarch: boolean = true;
+   538→  2337→let empty: null = null;
+   539→  2338→let notDefined: undefined = undefined;
+   540→  2339→// Arrays
+   541→  2340→let skills: string[] = ["Shadow Exchange", "Ruler's Authority"];
+   542→  2341→let levels: Array<number> = [1, 2, 3];
+   543→  2342→// Tuple
+   544→  2343→let hunter: [string, number] = ["Jin-Woo", 99];
+   545→  2344→// Object
+   546→  2345→let hunterObj: { name: string; level: number } = {
+   547→  2346→name: "Jin-Woo",
+   548→  2347→level: 99
+   549→  2348→};
+   550→  2349→// Any (avoid this)
+   551→  2350→let danger: any = "could be anything";
+   552→  2351→danger = 42; // no error — defeats the purpose
+   553→  2352→ BOSS FIGHT
+   554→  2353→BOSS FIGHT: AVOID "any" TYPE
+   555→  2354→The any type disables type checking entirely.
+   556→  2355→Use unknown for truly unknown types and narrow with type guards.
+   557→  2356→Use strict mode in tsconfig.json to catch any usage.
+   558→  2357→4. Interfaces & Type Aliases
+   559→  2358→Interfaces and type aliases define the shape of objects. Interfaces can be extended and merged; type
+   560→  2359→aliases are more flexible.
+   561→  2360→TypeScript: The System's Secret Language AI-Driven Full Stack Web Dev
+   562→  2361→Page 4
+   563→  2362→// Interface
+   564→  2363→interface Hunter {
+   565→  2364→name: string;
+   566→  2365→level: number;
+   567→  2366→rank: "F" | "E" | "D" | "C" | "B" | "A" | "S";
+   568→  2367→skills?: string[]; // optional
+   569→  2368→}
+   570→  2369→// Type Alias
+   571→  2370→type ShadowSoldier = {
+   572→  2371→name: string;
+   573→  2372→level: number;
+   574→  2373→master: Hunter;
+   575→  2374→};
+   576→  2375→// Extending
+   577→  2376→interface EliteHunter extends Hunter {
+   578→  2377→title: string;
+   579→  2378→guild: string;
+   580→  2379→}
+   581→  2380→const jinWoo: EliteHunter = {
+   582→  2381→name: "Sung Jin-Woo",
+   583→  2382→level: 99,
+   584→  2383→rank: "S",
+   585→  2384→title: "Shadow Monarch",
+   586→  2385→guild: "Ahjin"
+   587→  2386→};
+   588→  2387→5. Generics — Adaptive Power
+   589→  2388→ THE SYSTEM SAYS
+   590→  2389→"Generics are like adaptive weapons — they change their type based on what you feed them. Write
+   591→  2390→one function, and it works with any type." — The System
+   592→  2391→// Generic function
+   593→  2392→function getLevel<T>(entity: T): string {
+   594→  2393→return `Level of ${JSON.stringify(entity)}`;
+   595→  2394→}
+   596→  2395→// Generic interface
+   597→  2396→interface ApiResponse<T> {
+   598→  2397→data: T;
+   599→  2398→status: number;
+   600→  2399→message: string;
+   601→  2400→}
+   602→  2401→// Using generics
+   603→  2402→const response: ApiResponse<Hunter> = {
+   604→  2403→data: { name: "Jin-Woo", level: 99, rank: "S" },
+   605→  2404→status: 200,
+   606→  2405→message: "Success"
+   607→  2406→};
+   608→  2407→// Generic with constraints
+   609→  2408→function getProperty<T, K extends keyof T>(obj: T, key: K): T[K] {
+   610→  2409→return obj[key];
+   611→  2410→}
+   612→  2411→getProperty(jinWoo, "name"); // returns string
+   613→  2412→getProperty(jinWoo, "level"); // returns number
+   614→  2413→6. Union & Intersection Types
+   615→  2414→TypeScript: The System's Secret Language AI-Driven Full Stack Web Dev
+   616→  2415→Page 5
+   617→  2416→// Union — A OR B
+   618→  2417→type Status = "active" | "inactive" | "pending";
+   619→  2418→type Id = string | number;
+   620→  2419→function setStatus(status: Status) { /* ... */ }
+   621→  2420→setStatus("active"); // OK
+   622→  2421→// setStatus("unknown"); // ERROR
+   623→  2422→// Intersection — A AND B
+   624→  2423→interface HasName { name: string; }
+   625→  2424→interface HasLevel { level: number; }
+   626→  2425→type Hunter = HasName & HasLevel;
+   627→  2426→const h: Hunter = { name: "Jin-Woo", level: 99 };
+   628→  2427→7. Type Narrowing
+   629→  2428→// typeof narrowing
+   630→  2429→function processValue(value: string | number) {
+   631→  2430→if (typeof value === "string") {
+   632→  2431→return value.toUpperCase();
+   633→  2432→} else {
+   634→  2433→return value.toFixed(2);
+   635→  2434→}
+   636→  2435→}
+   637→  2436→// Discriminated union
+   638→  2437→type Attack =
+   639→  2438→| { type: "melee"; damage: number }
+   640→  2439→| { type: "ranged"; damage: number; range: number };
+   641→  2440→function executeAttack(attack: Attack) {
+   642→  2441→switch (attack.type) {
+   643→  2442→case "melee":
+   644→  2443→console.log(`Melee: ${attack.damage}`);
+   645→  2444→break;
+   646→  2445→case "ranged":
+   647→  2446→console.log(`Ranged: ${attack.damage} at ${attack.range}`);
+   648→  2447→break;
+   649→  2448→}
+   650→  2449→}
+   651→  2450→8. Utility Types
+   652→  2451→Utility Type What It Does Example
+   653→  2452→Partial<T> All properties optional Partial<Hunter>
+   654→  2453→Required<T> All properties required Required<Hunter>
+   655→  2454→Pick<T, K> Only selected properties Pick<Hunter, "name" | "level">
+   656→  2455→Omit<T, K> All except selected Omit<Hunter, "skills">
+   657→  2456→Record<K, V> Object with key type K, value type V Record<string, number>
+   658→  2457→Readonly<T> All properties readonly Readonly<Hunter>
+   659→  2458→TypeScript: The System's Secret Language AI-Driven Full Stack Web Dev
+   660→  2459→Page 6
+   661→  2460→interface Hunter {
+   662→  2461→name: string;
+   663→  2462→level: number;
+   664→  2463→rank: string;
+   665→  2464→skills: string[];
+   666→  2465→}
+   667→  2466→// Partial — for updates (all fields optional)
+   668→  2467→function updateHunter(id: string, updates: Partial<Hunter>) { /* ... */ }
+   669→  2468→updateHunter("1", { level: 100 }); // OK
+   670→  2469→// Pick — for previews
+   671→  2470→type HunterPreview = Pick<Hunter, "name" | "rank">;
+   672→  2471→// Omit — for creation (remove auto-generated fields)
+   673→  2472→type CreateHunter = Omit<Hunter, "id">;
+   674→  2473→9. TypeScript with React
+   675→  2474→// Typed component props
+   676→  2475→interface HunterCardProps {
+   677→  2476→name: string;
+   678→  2477→level: number;
+   679→  2478→rank: string;
+   680→  2479→onSelect?: (name: string) => void;
+   681→  2480→}
+   682→  2481→function HunterCard({ name, level, rank, onSelect }: HunterCardProps) {
+   683→  2482→return (
+   684→  2483→<div onClick={() => onSelect?.(name)}>
+   685→  2484→<h3>{name}</h3>
+   686→  2485→<p>Level {level} — {rank}-Rank</p>
+   687→  2486→</div>
+   688→  2487→);
+   689→  2488→}
+   690→  2489→// Typed useState
+   691→  2490→const [hunters, setHunters] = useState<Hunter[]>([]);
+   692→  2491→// Typed event handler
+   693→  2492→const handleSubmit = (e: React.FormEvent<HTMLFormElement>) => {
+   694→  2493→e.preventDefault();
+   695→  2494→};
+   696→  2495→10. Your Quest: Type-Safe Application
+   697→  2496→ BOSS FIGHT
+   698→  2497→BOSS FIGHT: Convert a JavaScript React app to TypeScript:
+   699→  2498→1. Define interfaces for all data models
+   700→  2499→2. Type all component props
+   701→  2500→3. Type all useState hooks
+   702→  2501→4. Add discriminated unions for complex state
+   703→  2502→5. Use utility types for API responses
+   704→  2503→TypeScript: The System's Secret Language AI-Driven Full Stack Web Dev
+   705→  2504→Page 7
+   706→  2505→ SYSTEM NOTIFICATION
+   707→  2506→QUEST COMPLETE: TypeScript Fundamentals
+   708→  2507→+300 Developer XP
+   709→  2508→Skill Unlocked: Type Safety
+   710→  2509→Rank: D → C
+   711→  2510→New Title: "The Typed"
+   712→  2511→Your code now has armor against bugs.
+   713→  2512→The next Gate awaits: Node.js & Databases.
+   714→  2513→TypeScript: The System's Secret Language AI-Driven Full Stack Web Dev
+   715→  2514→Page 8
+   716→  2515→References & Official Sources
+   717→  2516→All information in this document has been verified against official documentation.
+   718→  2517→1. TypeScript Official Documentation
+   719→  2518→https://www.typescriptlang.org/docs/
+   720→  2519→2. TypeScript Handbook
+   721→  2520→https://www.typescriptlang.org/docs/handbook/
+   722→  2521→3. TypeScript Playground
+   723→  2522→https://www.typescriptlang.org/play
+   724→  2523→4. TypeScript GitHub Repository
+   725→  2524→https://github.com/microsoft/TypeScript
+   726→  2525→5. React TypeScript Cheatsheet
+   727→  2526→https://react-typescript-cheatsheet.netlify.app/
+   728→  2527→Node.js: The
+   729→  2528→Shadow Army's Engine
+   730→  2529→Arc 2: The Shadow Army — Gate 6 of 46
+   731→  2530→Rank: C → C+ · +200 XP · Skill: Server-Side Master
+   732→  2531→y
+   733→  2532→The Developer System · Solo Leveling Style · All Content Verified Against Official Docs
+   734→  2533→Node.js: The Shadow Army's Engine AI-Driven Full Stack Web Dev
+   735→  2534→Page 2
+   736→  2535→Table of Contents
+   737→  2536→1. The Army Gathers — Node.js Unveiled
+   738→  2537→2. What is Node.js?
+   739→  2538→3. Modules & Package Management (npm)
+   740→  2539→4. Express.js — Building the API Server
+   741→  2540→5. Routing & Middleware
+   742→  2541→6. File System Operations
+   743→  2542→7. Event Loop — The Heartbeat
+   744→  2543→8. Error Handling Patterns
+   745→  2544→9. Your Quest: Build a REST API
+   746→  2545→ THE SYSTEM SAYS
+   747→  2546→"Frontend is the face of your application. Backend is the brain. Node.js lets you run JavaScript on the
+   748→  2547→server — the same language you already know, now commanding databases, APIs, and servers." —
+   749→  2548→The Developer System
+   750→  2549→1. The Army Gathers — Node.js Unveiled
+   751→  2550→ SYSTEM NOTIFICATION
+   752→  2551→NEW QUEST AVAILABLE
+   753→  2552→Quest: Master Backend Development with Node.js
+   754→  2553→Reward: +200 Developer XP
+   755→  2554→Rank Required: C
+   756→  2555→Skill to Unlock: Server-Side Mastery
+   757→  2556→Proceed? (Y/N)
+   758→  2557→2. What is Node.js?
+   759→  2558→Node.js is a JavaScript runtime built on Chrome's V8 engine. It allows you to run JavaScript outside the
+   760→  2559→browser, on servers, desktops, and even embedded devices.
+   761→  2560→Feature Description
+   762→  2561→Event-Driven Non-blocking I/O model for high concurrency
+   763→  2562→Single-Threaded One thread handles all requests via event loop
+   764→  2563→NPM World's largest package registry (3M+ packages)
+   765→  2564→Cross-Platform Runs on Windows, macOS, Linux
+   766→  2565→V8 Engine Compiles JS to native machine code
+   767→  2566→3. Modules & Package Management (npm)
+   768→  2567→Node.js: The Shadow Army's Engine AI-Driven Full Stack Web Dev
+   769→  2568→Page 3
+   770→  2569→# Initialize a new project
+   771→  2570→npm init -y
+   772→  2571→# Install a package
+   773→  2572→npm install express
+   774→  2573→# Install as dev dependency
+   775→  2574→npm install --save-dev nodemon
+   776→  2575→# Module system
+   777→  2576→// ES Modules (modern)
+   778→  2577→import express from "express";
+   779→  2578→export const handler = () => {};
+   780→  2579→// CommonJS (legacy)
+   781→  2580→const express = require("express");
+   782→  2581→module.exports = { handler };
+   783→  2582→4. Express.js — Building the API Server
+   784→  2583→Express.js is the most popular Node.js web framework. It provides a minimal, flexible foundation for
+   785→  2584→building APIs and web applications.
+   786→  2585→import express from "express";
+   787→  2586→const app = express();
+   788→  2587→const PORT = process.env.PORT || 3000;
+   789→  2588→// Middleware
+   790→  2589→app.use(express.json());
+   791→  2590→// Routes
+   792→  2591→app.get("/", (req, res) => {
+   793→  2592→res.json({ message: "Shadow Army API" });
+   794→  2593→});
+   795→  2594→app.get("/hunters", (req, res) => {
+   796→  2595→res.json([
+   797→  2596→{ id: 1, name: "Sung Jin-Woo", rank: "S" },
+   798→  2597→{ id: 2, name: "Cha Hae-In", rank: "A" }
+   799→  2598→]);
+   800→  2599→});
+   801→
+   802→[showing lines 1800-2599 of 7244; use offset=2600 with limit to continue reading]

@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>The Developer System</title>
+<style>
+  @page { size: 210mm 297mm; margin: 0; }
+  html, body {
+    margin: 0; padding: 0;
+    background: #0F172A;
+    width: 210mm; height: 297mm;
+    font-family: -apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    color: #E2E8F0;
+  }
+  .cover {
+    width: 210mm; height: 297mm;
+    position: relative;
+    overflow: hidden;
+    background:
+      radial-gradient(ellipse 800px 600px at 80% 10%, rgba(99,102,241,0.25), transparent 70%),
+      radial-gradient(ellipse 600px 400px at 10% 90%, rgba(14,165,233,0.15), transparent 70%),
+      linear-gradient(180deg, #0F172A 0%, #1E1B4B 50%, #0F172A 100%);
+  }
+  /* Subtle grid overlay */
+  .grid-overlay {
+    position: absolute; inset: 0;
+    background-image:
+      linear-gradient(rgba(99,102,241,0.04) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(99,102,241,0.04) 1px, transparent 1px);
+    background-size: 40px 40px;
+    pointer-events: none;
+  }
+  /* Top accent bar */
+  .top-bar {
+    position: absolute;
+    top: 18mm; left: 18mm;
+    width: 60mm; height: 3px;
+    background: linear-gradient(90deg, #6366F1, #0EA5E9);
+    border-radius: 2px;
+  }
+  .top-label {
+    position: absolute;
+    top: 22mm; left: 18mm;
+    font-size: 10pt;
+    font-weight: 700;
+    letter-spacing: 4px;
+    color: #A5B4FC;
+    text-transform: uppercase;
+  }
+  /* Main title block */
+  .title-block {
+    position: absolute;
+    top: 80mm; left: 18mm;
+    width: 174mm;
+  }
+  .title {
+    font-size: 56pt;
+    font-weight: 800;
+    line-height: 1.05;
+    color: #FFFFFF;
+    margin: 0;
+    letter-spacing: -1px;
+  }
+  .title-accent {
+    color: #818CF8;
+  }
+  .subtitle {
+    margin-top: 12mm;
+    font-size: 14pt;
+    font-weight: 400;
+    line-height: 1.5;
+    color: #CBD5E1;
+    max-width: 150mm;
+  }
+  .subtitle strong {
+    color: #E0E7FF;
+    font-weight: 600;
+  }
+  /* Arc badges */
+  .arcs {
+    position: absolute;
+    bottom: 60mm; left: 18mm;
+    width: 174mm;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 6mm;
+  }
+  .arc {
+    border: 1px solid rgba(99,102,241,0.3);
+    border-left: 2px solid #6366F1;
+    background: rgba(15, 23, 42, 0.4);
+    padding: 5mm 4mm;
+    border-radius: 2px;
+  }
+  .arc-num {
+    font-size: 8pt;
+    font-weight: 700;
+    color: #818CF8;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    margin-bottom: 2mm;
+  }
+  .arc-name {
+    font-size: 9pt;
+    font-weight: 600;
+    color: #E2E8F0;
+    line-height: 1.2;
+  }
+  /* Bottom metadata */
+  .meta {
+    position: absolute;
+    bottom: 18mm; left: 18mm;
+    right: 18mm;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    font-size: 8.5pt;
+    color: #64748B;
+    letter-spacing: 0.5px;
+  }
+  .meta-left { color: #94A3B8; }
+  .meta-right {
+    text-align: right;
+    color: #64748B;
+    font-family: 'SF Mono', Monaco, 'Cascadia Code', 'Roboto Mono', Consolas, monospace;
+  }
+  .meta-right .ver {
+    color: #818CF8;
+    font-weight: 700;
+  }
+  /* Decorative corner element */
+  .corner-deco {
+    position: absolute;
+    top: 18mm; right: 18mm;
+    width: 30mm; height: 30mm;
+  }
+  .corner-deco svg { width: 100%; height: 100%; }
+  /* "46 CHAPTERS" stat */
+  .stat {
+    position: absolute;
+    top: 195mm; right: 18mm;
+    text-align: right;
+  }
+  .stat-num {
+    font-size: 64pt;
+    font-weight: 800;
+    color: #6366F1;
+    line-height: 0.9;
+    letter-spacing: -2px;
+  }
+  .stat-label {
+    font-size: 9pt;
+    font-weight: 600;
+    color: #94A3B8;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-top: 2mm;
+  }
+</style>
+</head>
+<body>
+<div class="cover">
+  <div class="grid-overlay"></div>
+  <div class="top-bar"></div>
+  <div class="top-label">The Developer System</div>
+
+  <!-- Decorative corner SVG -->
+  <div class="corner-deco">
+    <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+      <circle cx="50" cy="50" r="45" fill="none" stroke="#6366F1" stroke-width="0.8" opacity="0.6"/>
+      <circle cx="50" cy="50" r="32" fill="none" stroke="#6366F1" stroke-width="0.6" opacity="0.4"/>
+      <circle cx="50" cy="50" r="20" fill="none" stroke="#6366F1" stroke-width="0.4" opacity="0.3"/>
+      <line x1="50" y1="5" x2="50" y2="95" stroke="#6366F1" stroke-width="0.3" opacity="0.4"/>
+      <line x1="5" y1="50" x2="95" y2="50" stroke="#6366F1" stroke-width="0.3" opacity="0.4"/>
+      <circle cx="50" cy="50" r="3" fill="#6366F1"/>
+    </svg>
+  </div>
+
+  <!-- 46 stat -->
+  <div class="stat">
+    <div class="stat-num">46</div>
+    <div class="stat-label">Chapters · 7 Arcs</div>
+  </div>
+
+  <!-- Main title -->
+  <div class="title-block">
+    <h1 class="title">The Developer<br><span class="title-accent">System</span></h1>
+    <p class="subtitle">
+      <strong>AI-Driven Full Stack Web Development</strong><br>
+      A complete 46-chapter reference guide — from HTML &amp; CSS to LLMs, MLOps, and the capstone project. All content verified against official documentation.
+    </p>
+  </div>
+
+  <!-- Arc badges -->
+  <div class="arcs">
+    <div class="arc"><div class="arc-num">Arc 1</div><div class="arc-name">The Awakening</div></div>
+    <div class="arc"><div class="arc-num">Arc 2</div><div class="arc-name">The Shadow Army</div></div>
+    <div class="arc"><div class="arc-num">Arc 3</div><div class="arc-name">Demon Slayer Corps</div></div>
+    <div class="arc"><div class="arc-num">Arc 4</div><div class="arc-name">The Monarchs</div></div>
+    <div class="arc"><div class="arc-num">Arc 5</div><div class="arc-name">Jujutsu Corps</div></div>
+    <div class="arc"><div class="arc-num">Arc 6</div><div class="arc-name">Kaiju Defense</div></div>
+    <div class="arc"><div class="arc-num">Arc 7</div><div class="arc-name">Shadow Throne</div></div>
+    <div class="arc"><div class="arc-num">Final</div><div class="arc-name">Capstone Project</div></div>
+  </div>
+
+  <!-- Bottom metadata -->
+  <div class="meta">
+    <div class="meta-left">
+      Anime Narrative Style · Solo Leveling | Demon Slayer | Jujutsu Kaisen
+    </div>
+    <div class="meta-right">
+      REVISED EDITION<br>
+      <span class="ver">v2.0 // FACT-CHECKED</span>
+    </div>
+  </div>
+</div>
+</body>
+</html>

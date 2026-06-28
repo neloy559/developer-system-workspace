@@ -1,0 +1,2002 @@
+     1→THE DEVELOPER SYSTEM
+     2→AI-Driven Full Stack Web Development
+     3→Complete 46-PDF Reference Guide
+     4→Arc 1: The Awakening
+     5→Arc 2: The Shadow Army
+     6→Arc 3: Demon Slayer Corps
+     7→Arc 4: The Monarchs
+     8→Arc 5: Jujutsu Corps
+     9→Arc 6: Kaiju Defense
+    10→Arc 7: Shadow Throne
+    11→All content verified against official documentation
+    12→Anime Narrative Style: Solo Leveling | Demon Slayer | Jujutsu Kaisen
+    13→TABLE OF CONTENTS
+    14→Arc 1: The Awakening
+    15→01. HTML & CSS Fundamentals
+    16→02. JavaScript Fundamentals
+    17→03. React Fundamentals
+    18→04. Next.js Full Stack
+    19→05. TypeScript Fundamentals
+    20→Arc 2: The Shadow Army
+    21→06. Node.js Backend
+    22→07. Databases
+    23→08. Authentication
+    24→09. API Design
+    25→Arc 3: Demon Slayer Corps
+    26→10. Git & Version Control
+    27→11. Docker Containerization
+    28→12. Linux Fundamentals
+    29→13. Networking
+    30→14. DNS & CDN
+    31→15. Hosting & Deployment
+    32→16. Shell Scripting
+    33→17. Cloudflare
+    34→Arc 4: The Monarchs
+    35→18. Python Fundamentals
+    36→19. Object-Oriented Programming
+    37→20. Data Structures & Algorithms
+    38→21. Design Patterns
+    39→22. Functional Programming
+    40→1
+    41→TABLE OF CONTENTS (continued)
+    42→Arc 4: The Monarchs
+    43→23. System Design
+    44→24. Technical Writing
+    45→Arc 5: Jujutsu Corps
+    46→25. Testing
+    47→26. CI/CD Pipelines
+    48→27. Kubernetes
+    49→28. Terraform
+    50→29. Monitoring & Observability
+    51→Arc 6: Kaiju Defense
+    52→30. Message Queues
+    53→31. gRPC & Protocol Buffers
+    54→32. Serverless Architecture
+    55→33. Microservices
+    56→34. Penetration Testing
+    57→35. Encryption & Cryptography
+    58→36. OAuth 2.0 Deep Dive
+    59→Arc 7: Shadow Throne
+    60→37. LLM Fine-tuning
+    61→38. MLOps
+    62→39. Computer Vision
+    63→40. Natural Language Processing
+    64→41. React Native Mobile
+    65→42. n8n Automation
+    66→43. Agile & Scrum
+    67→44. DevOps Culture
+    68→2
+    69→TABLE OF CONTENTS (continued)
+    70→Arc 7: Shadow Throne
+    71→45. Portfolio Building
+    72→46. Capstone Project
+    73→3
+    74→PRD: Pre-Development Research & PlanningMind Map: What You Need Before Writing Code
+    75→1. FIND THE GOAL
+    76→What problem to solve?
+    77→2. DEFINE FEATURES
+    78→What capabilities needed?
+    79→3. CHOOSE TECH
+    80→What technologies fit?
+    81→4. SELECT STACK
+    82→Full technology stack?
+    83→5. CHECK EXPERTISE
+    84→Do you know the stack?
+    85→6. PLAN MVP
+    86→What ships first?
+    87→7. CODE & BUILD
+    88→Follow principles!
+    89→Never start with tech.
+    90→Feature creep kills projects.
+    91→Match tech to features.
+    92→One stack, one purpose.
+    93→Rating 1-5 scale.
+    94→Industry standards.
+    95→YAGNI + SOLID + KISS.
+    96→Problem-first,
+    97→not solution-first
+    98→MVP = Minimum
+    99→Viable Product
+   100→See PDF 09, 21, 23
+   101→See PDF 04, 06, 07
+   102→Rating: 1=Beginner
+   103→5=Expert
+   104→See PDF 43, 44
+   105→See PDF 19, 21, 22
+   106→THREE SCENARIOS, ONE GOAL
+   107→CLIENT FIRST
+   108→Client gives requirement
+   109→-> Goal identification
+   110→-> Feature planning
+   111→-> Tech selection
+   112→SUDDEN IDEA
+   113→You have an idea
+   114→-> Validate the goal
+   115→-> Define scope
+   116→-> Plan features
+   117→COLD APPROACH
+   118→No idea yet
+   119→-> Find a problem
+   120→-> Research market
+   121→-> Define goal
+   122→All three scenarios converge to: GOAL -> FEATURES -> TECH -> STACK
+   123→Research 1
+   124→FRONTEND TECH MAP
+   125→Core Technologies & Official Documentation
+   126→FRONTEND Development
+   127→HTML5
+   128→mdn.io/HTML
+   129→PDF 01, Sec 2
+   130→CSS3
+   131→mdn.io/CSS
+   132→PDF 01, Sec 4
+   133→JavaScript (ES6+)
+   134→mdn.io/JavaScript
+   135→PDF 02, Sec 2
+   136→TypeScript
+   137→typescriptlang.org/docs
+   138→PDF 05, Sec 2
+   139→FRAMEWORKS & LIBRARIES
+   140→React
+   141→react.dev
+   142→PDF 03, Sec 2
+   143→Next.js
+   144→nextjs.org/docs
+   145→PDF 04, Sec 2
+   146→Vite
+   147→vitejs.dev
+   148→PDF 03, Sec 10
+   149→React Native
+   150→reactnative.dev
+   151→PDF 41, Sec 2
+   152→STYLING & UI
+   153→Tailwind CSS
+   154→tailwindcss.com
+   155→PDF 01 (ref)
+   156→CSS Flexbox
+   157→mdn.io/CSS_Flexbox
+   158→PDF 01, Sec 6
+   159→CSS Grid
+   160→mdn.io/CSS_Grid
+   161→PDF 01, Sec 7
+   162→Responsive Design
+   163→mdn.io/Responsive
+   164→PDF 01, Sec 8
+   165→STATE MANAGEMENT & DATA FETCHING
+   166→React Context
+   167→react.dev/reference/react/us..
+   168→PDF 03, Sec 6
+   169→Zustand
+   170→github.com/pmndrs/zustand
+   171→PDF 03 (ref)
+   172→TanStack Query
+   173→tanstack.com/query
+   174→PDF 04 (ref)
+   175→Redux Toolkit
+   176→redux-toolkit.js.org
+   177→PDF 03 (ref)
+   178→PERFORMANCE & OPTIMIZATION
+   179→Lighthouse
+   180→developer.chrome.com/docs/li..
+   181→PDF 01 (ref)
+   182→Core Web Vitals
+   183→web.dev/vitals
+   184→PDF 01 (ref)
+   185→Code Splitting
+   186→nextjs.org/docs/code-splitting
+   187→PDF 04, Sec 3
+   188→Image Optimization
+   189→nextjs.org/docs/image-optimi..
+   190→PDF 04, Sec 8
+   191→SEO & ACCESSIBILITY
+   192→SEO Basics
+   193→google.com/search/docs/seo
+   194→PDF 01 (ref)
+   195→A11y (WCAG)
+   196→w3.org/WAI/WCAG
+   197→PDF 01 (ref)
+   198→Schema.org
+   199→schema.org
+   200→PDF 01 (ref)
+   201→Meta Tags
+   202→nextjs.org/docs/metadata
+   203→PDF 04, Sec 8
+   204→Detailed study: See individual PDFs listed above | Official docs: Always refer to official documentation
+   205→Research 2
+   206→FRONTEND TECH MAP (continued)
+   207→Testing, Tools & Ecosystem
+   208→FRONTEND TESTING
+   209→Jest
+   210→jestjs.io
+   211→PDF 25, Sec 4
+   212→Vitest
+   213→vitest.dev
+   214→PDF 25, Sec 4
+   215→Playwright
+   216→playwright.dev
+   217→PDF 25, Sec 6
+   218→Testing Library
+   219→testing-library.com
+   220→PDF 25 (ref)
+   221→BUILD TOOLS & BUNDLERS
+   222→Webpack
+   223→webpack.js.org
+   224→PDF 03 (ref)
+   225→Vite
+   226→vitejs.dev
+   227→PDF 03, Sec 10
+   228→esbuild
+   229→esbuild.github.io
+   230→PDF 03 (ref)
+   231→Turbopack
+   232→turbo.build/pack
+   233→PDF 04 (ref)
+   234→PACKAGE MANAGERS
+   235→npm
+   236→docs.npmjs.com
+   237→PDF 06, Sec 3
+   238→yarn
+   239→yarnpkg.com
+   240→PDF 06 (ref)
+   241→pnpm
+   242→pnpm.io
+   243→PDF 06 (ref)
+   244→bun
+   245→bun.sh
+   246→PDF 06 (ref)
+   247→LINTING & FORMATTING
+   248→ESLint
+   249→eslint.org
+   250→PDF 10 (ref)
+   251→Prettier
+   252→prettier.io
+   253→PDF 10 (ref)
+   254→Stylelint
+   255→stylelint.io
+   256→PDF 01 (ref)
+   257→Husky
+   258→typicode.github.io/husky
+   259→PDF 10 (ref)
+   260→FRONTEND DEPLOYMENT
+   261→Vercel
+   262→vercel.com/docs
+   263→PDF 04, 15
+   264→Netlify
+   265→docs.netlify.com
+   266→PDF 15 (ref)
+   267→Cloudflare Pages
+   268→cloudflare.com/pages
+   269→PDF 17, Sec 6
+   270→GitHub Pages
+   271→docs.github.com/pages
+   272→PDF 15 (ref)
+   273→QUICK REFERENCE: Frontend Decision Flow
+   274→Static Site? -> HTML + CSS + JS -> Vercel/Cloudflare Pages
+   275→Interactive App? -> React + TypeScript -> Next.js + Vercel
+   276→Mobile? -> React Native + Expo -> Build & Deploy
+   277→Enterprise? -> Next.js + TypeScript + Tailwind + Jest + ESLint
+   278→Portfolio? -> HTML/CSS/JS or Next.js -> Vercel
+   279→Research 3
+   280→PRD: Pre-Development Research & PlanningMind Map: What You Need Before Writing Code
+   281→1. FIND THE GOAL
+   282→What problem to solve?
+   283→2. DEFINE FEATURES
+   284→What capabilities needed?
+   285→3. CHOOSE TECH
+   286→What technologies fit?
+   287→4. SELECT STACK
+   288→Full technology stack?
+   289→5. CHECK EXPERTISE
+   290→Do you know the stack?
+   291→6. PLAN MVP
+   292→What ships first?
+   293→7. CODE & BUILD
+   294→Follow principles!
+   295→Never start with tech.
+   296→Feature creep kills projects.
+   297→Match tech to features.
+   298→One stack, one purpose.
+   299→Rating 1-5 scale.
+   300→Industry standards.
+   301→YAGNI + SOLID + KISS.
+   302→Problem-first,
+   303→not solution-first
+   304→MVP = Minimum
+   305→Viable Product
+   306→See PDF 09, 21, 23
+   307→See PDF 04, 06, 07
+   308→Rating: 1=Beginner
+   309→5=Expert
+   310→See PDF 43, 44
+   311→See PDF 19, 21, 22
+   312→THREE SCENARIOS, ONE GOAL
+   313→CLIENT FIRST
+   314→Client gives requirement
+   315→-> Goal identification
+   316→-> Feature planning
+   317→-> Tech selection
+   318→SUDDEN IDEA
+   319→You have an idea
+   320→-> Validate the goal
+   321→-> Define scope
+   322→-> Plan features
+   323→COLD APPROACH
+   324→No idea yet
+   325→-> Find a problem
+   326→-> Research market
+   327→-> Define goal
+   328→All three scenarios converge to: GOAL -> FEATURES -> TECH -> STACK
+   329→Research 1
+   330→BACKEND TECH MAP (continued)
+   331→Architecture Patterns & Decision Guide
+   332→BACKEND ARCHITECTURE PATTERNS
+   333→Monolith
+   334→Single codebase
+   335→Simple deployment
+   336→Good for small teams
+   337→PDF 23, Sec 7
+   338→Microservices
+   339→Independent services
+   340→Scalable per component
+   341→Complex orchestration
+   342→PDF 33, Sec 2
+   343→Serverless
+   344→No server management
+   345→Pay per execution
+   346→Cold start limits
+   347→PDF 32, Sec 2
+   348→MESSAGING PATTERNS
+   349→Event Sourcing
+   350→Store events, not state
+   351→Audit trail capability
+   352→PDF 30, Sec 2
+   353→CQRS
+   354→Separate read/write
+   355→Scalable reads
+   356→PDF 30, Sec 2
+   357→Saga Pattern
+   358→Distributed transactions
+   359→Step-by-step rollback
+   360→PDF 33, Sec 5
+   361→BACKEND DECISION FLOW
+   362→Simple API? -> Node.js + Express + PostgreSQL
+   363→AI/ML features? -> Python + FastAPI + PostgreSQL
+   364→Real-time? -> Node.js + WebSocket + Redis
+   365→High throughput? -> Go/Rust + gRPC + Kafka
+   366→No server mgmt? -> Serverless (Lambda/Vercel Functions)
+   367→Enterprise? -> Microservices + K8s + API Gateway
+   368→Research 5
+   369→DBMS TECH MAP
+   370→Databases, ORMs & Data Management
+   371→Management DATABASE
+   372→SQL DATABASES (Relational)
+   373→PostgreSQL
+   374→postgresql.org/docs/
+   375→PDF 07, Sec 3
+   376→MySQL
+   377→dev.mysql.com/doc/
+   378→PDF 07 (ref)
+   379→SQLite
+   380→sqlite.org/docs.html
+   381→PDF 07 (ref)
+   382→MariaDB
+   383→mariadb.com/docs
+   384→PDF 07 (ref)
+   385→NOSQL DATABASES
+   386→MongoDB
+   387→mongodb.com/docs
+   388→PDF 07, Sec 4
+   389→Redis
+   390→redis.io/docs
+   391→PDF 07, Sec 6
+   392→DynamoDB
+   393→aws.amazon.com/dynamodb
+   394→PDF 07 (ref)
+   395→Cassandra
+   396→cassandra.apache.org/docs
+   397→PDF 07 (ref)
+   398→ORMs & QUERY BUILDERS
+   399→Prisma
+   400→prisma.io/docs
+   401→PDF 07, Sec 5
+   402→Mongoose
+   403→mongoosejs.com/docs/
+   404→PDF 07, Sec 6
+   405→Drizzle
+   406→orm.drizzle.team
+   407→PDF 07 (ref)
+   408→TypeORM
+   409→typeorm.io
+   410→PDF 07 (ref)
+   411→KEY CONCEPTS
+   412→Indexing
+   413→Speed up queries
+   414→B-tree, Hash, GIN
+   415→See PDF 07
+   416→ACID Compliance
+   417→Atomicity, Consistency
+   418→Isolation, Durability
+   419→See PDF 07
+   420→Replication
+   421→Master-slave, Master-master
+   422→Read replicas
+   423→See PDF 23
+   424→Sharding
+   425→Horizontal partitioning
+   426→Distribute data across nodes
+   427→See PDF 23
+   428→Caching (Redis)
+   429→In-memory data store
+   430→Session, API cache
+   431→See PDF 07
+   432→Connection Pooling
+   433→Reuse DB connections
+   434→Performance optimization
+   435→See PDF 07
+   436→Research 6
+   437→DBMS TECH MAP (continued)
+   438→Managed Services & Decision Guide
+   439→MANAGED DATABASE SERVICES
+   440→Supabase
+   441→supabase.com/docs/database
+   442→PDF 07 (ref)
+   443→Neon
+   444→neon.tech/docs
+   445→PDF 07 (ref)
+   446→PlanetScale
+   447→planetscale.com/docs
+   448→PDF 07 (ref)
+   449→MongoDB Atlas
+   450→mongodb.com/docs/atlas
+   451→PDF 07 (ref)
+   452→AWS RDS
+   453→aws.amazon.com/rds
+   454→PDF 07 (ref)
+   455→Google Cloud SQL
+   456→cloud.google.com/sql/docs
+   457→PDF 07 (ref)
+   458→Azure SQL
+   459→azure.microsoft.com/azure-sql
+   460→PDF 07 (ref)
+   461→Upstash
+   462→upstash.com/docs
+   463→PDF 07 (ref)
+   464→SQL vs NoSQL DECISION
+   465→SQL (PostgreSQL, MySQL)
+   466→- Structured data, fixed schema
+   467→- Complex queries, JOINs
+   468→- ACID transactions
+   469→- Best for: E-commerce, Finance, ERP
+   470→NoSQL (MongoDB, Redis)
+   471→- Flexible schema, JSON-like
+   472→- High write throughput
+   473→- Horizontal scaling
+   474→- Best for: Real-time, IoT, Content
+   475→DATABASE DECISION FLOW
+   476→Structured data + ACID? -> PostgreSQL + Prisma
+   477→Flexible schema + rapid dev? -> MongoDB + Mongoose
+   478→Session + caching? -> Redis
+   479→Full-text search? -> Elasticsearch / Meilisearch
+   480→Real-time + auth? -> Supabase (PostgreSQL + Auth + Realtime)
+   481→Serverless? -> Neon / PlanetScale / Upstash
+   482→Research 7
+   483→BACKEND TECH MAP (continued)
+   484→Architecture Patterns & Decision Guide
+   485→BACKEND ARCHITECTURE PATTERNS
+   486→Monolith
+   487→Single codebase
+   488→Simple deployment
+   489→Good for small teams
+   490→PDF 23, Sec 7
+   491→Microservices
+   492→Independent services
+   493→Scalable per component
+   494→Complex orchestration
+   495→PDF 33, Sec 2
+   496→Serverless
+   497→No server management
+   498→Pay per execution
+   499→Cold start limits
+   500→PDF 32, Sec 2
+   501→MESSAGING PATTERNS
+   502→Event Sourcing
+   503→Store events, not state
+   504→Audit trail capability
+   505→PDF 30, Sec 2
+   506→CQRS
+   507→Separate read/write
+   508→Scalable reads
+   509→PDF 30, Sec 2
+   510→Saga Pattern
+   511→Distributed transactions
+   512→Step-by-step rollback
+   513→PDF 33, Sec 5
+   514→BACKEND DECISION FLOW
+   515→Simple API? -> Node.js + Express + PostgreSQL
+   516→AI/ML features? -> Python + FastAPI + PostgreSQL
+   517→Real-time? -> Node.js + WebSocket + Redis
+   518→High throughput? -> Go/Rust + gRPC + Kafka
+   519→No server mgmt? -> Serverless (Lambda/Vercel Functions)
+   520→Enterprise? -> Microservices + K8s + API Gateway
+   521→Research 5
+   522→DEVOPS TECH MAP (continued)
+   523→Hosting, Monitoring & Decision Guide
+   524→HOSTING & DEPLOYMENT
+   525→Vercel
+   526→vercel.com/docs
+   527→PDF 15, Sec 3
+   528→Railway
+   529→docs.railway.app
+   530→PDF 15, Sec 4
+   531→Render
+   532→render.com/docs
+   533→PDF 15, Sec 4
+   534→Fly.io
+   535→fly.io/docs
+   536→PDF 15 (ref)
+   537→MONITORING & OBSERVABILITY
+   538→Prometheus
+   539→prometheus.io/docs/
+   540→PDF 29, Sec 4
+   541→Grafana
+   542→grafana.com/docs/
+   543→PDF 29, Sec 4
+   544→Sentry
+   545→docs.sentry.io
+   546→PDF 29, Sec 5
+   547→OpenTelemetry
+   548→opentelemetry.io/docs/
+   549→PDF 29 (ref)
+   550→LINUX & SHELL
+   551→Linux
+   552→linuxjourney.com
+   553→PDF 12, Sec 2
+   554→Bash Scripting
+   555→gnu.org/software/bash/manual
+   556→PDF 16, Sec 2
+   557→Crontab
+   558→crontab.guru
+   559→PDF 16, Sec 8
+   560→SSH
+   561→ssh.com/academy/ssh
+   562→PDF 13, Sec 7
+   563→DNS & CDN
+   564→Cloudflare
+   565→developers.cloudflare.com
+   566→PDF 17, Sec 2
+   567→AWS Route 53
+   568→aws.amazon.com/route53
+   569→PDF 14 (ref)
+   570→DNSimple
+   571→dnsimple.com
+   572→PDF 14 (ref)
+   573→Let's Encrypt
+   574→letsencrypt.org
+   575→PDF 13 (ref)
+   576→DEVOPS DECISION FLOW
+   577→Frontend only? -> Vercel / Cloudflare Pages
+   578→Full-stack? -> Vercel (FE) + Railway/Render (BE)
+   579→Enterprise? -> AWS/GCP + Kubernetes + Terraform
+   580→Microservices? -> Docker + K8s + Helm + GitHub Actions
+   581→Simple deploy? -> Railway / Render / Fly.io
+   582→Monitoring? -> Prometheus + Grafana + Sentry
+   583→Research 9
+   584→SECURITY TECH MAP
+   585→Authentication, Encryption & Protection
+   586→SECURITY Essentials
+   587→OWASP TOP 10 (Must Know)
+   588→A01: Broken Access
+   589→Control
+   590→PDF 34, Sec 3
+   591→A02: Cryptographic
+   592→Failures
+   593→PDF 35, Sec 2
+   594→A03: Injection
+   595→(SQL, XSS, CMD)
+   596→PDF 34, Sec 3
+   597→A04: Insecure
+   598→Design
+   599→PDF 34, Sec 3
+   600→A05: Security
+   601→Misconfiguration
+   602→PDF 34, Sec 3
+   603→A06: Vulnerable
+   604→Components
+   605→PDF 34, Sec 3
+   606→A07: Auth Failures
+   607→PDF 08, Sec 2
+   608→A08: Data Integrity
+   609→Failures
+   610→PDF 35, Sec 2
+   611→AUTHENTICATION & AUTHORIZATION
+   612→JWT
+   613→jwt.io
+   614→PDF 08, Sec 4
+   615→OAuth 2.0
+   616→oauth.net
+   617→PDF 36, Sec 2
+   618→Session Auth
+   619→expressjs.com/security
+   620→PDF 08, Sec 6
+   621→Supabase Auth
+   622→supabase.com/docs/auth
+   623→PDF 08, Sec 7
+   624→ENCRYPTION & CRYPTOGRAPHY
+   625→bcrypt
+   626→npmjs.com/package/bcrypt
+   627→PDF 08, Sec 3
+   628→TLS/SSL
+   629→letsencrypt.org
+   630→PDF 35, Sec 4
+   631→AES Encryption
+   632→nodejs.org/api/crypto
+   633→PDF 35, Sec 2
+   634→RSA
+   635→rfc-editor.org/rfc8017
+   636→PDF 35, Sec 2
+   637→SECURITY HEADERS & TOOLS
+   638→Helmet.js
+   639→helmetjs.github.io
+   640→PDF 34, Sec 4
+   641→Snyk
+   642→docs.snyk.io
+   643→PDF 34, Sec 4
+   644→OWASP Cheat Sheet
+   645→owasp.org/cheatsheets
+   646→PDF 34 (ref)
+   647→CSP Header
+   648→mdn.io/HTTP/CSP
+   649→PDF 34 (ref)
+   650→PENETRATION TESTING
+   651→Burp Suite
+   652→portswigger.net/web-security
+   653→PDF 34, Sec 4
+   654→OWASP ZAP
+   655→www.zaproxy.org
+   656→PDF 34, Sec 4
+   657→Nmap
+   658→nmap.org
+   659→PDF 34 (ref)
+   660→Metasploit
+   661→www.metasploit.com
+   662→PDF 34 (ref)
+   663→Research 10
+   664→SECURITY TECH MAP (continued)
+   665→Best Practices & Decision Guide
+   666→SECURITY BEST PRACTICES
+   667→Password Hashing
+   668→Use bcrypt/argon2
+   669→Never store plain text
+   670→PDF 08, Sec 3
+   671→Input Validation
+   672→Sanitize all inputs
+   673→Prevent SQL injection
+   674→PDF 34, Sec 3
+   675→Rate Limiting
+   676→Prevent brute force
+   677→express-rate-limit
+   678→PDF 09, Sec 6
+   679→CORS Policy
+   680→Allow specific origins
+   681→Not wildcard *
+   682→PDF 09 (ref)
+   683→HTTPS Everywhere
+   684→SSL/TLS certificates
+   685→Let's Encrypt free
+   686→PDF 13, Sec 4
+   687→Environment Vars
+   688→Never commit secrets
+   689→.env files + dotenv
+   690→PDF 15, Sec 7
+   691→OAUTH 2.0 FLOWS
+   692→Authorization Code + PKCE
+   693→(Recommended for SPAs)
+   694→1. Client -> Auth Server (with code_challenge)
+   695→2. User authenticates
+   696→3. Auth Server -> Client (with code)
+   697→4. Client -> Auth Server (code + code_verifier)
+   698→5. Auth Server -> Client (access_token)
+   699→Client Credentials
+   700→(For server-to-server)
+   701→1. Client sends client_id + client_secret
+   702→2. Auth Server validates credentials
+   703→3. Auth Server -> Client (access_token)
+   704→Use: API-to-API, microservices
+   705→SECURITY DECISION FLOW
+   706→SPA + Social Login? -> OAuth 2.0 (PKCE) + Supabase Auth
+   707→API + Mobile? -> JWT + Refresh Tokens + HTTPS
+   708→E-commerce? -> Session Auth + CSRF + Rate Limiting
+   709→Enterprise? -> OAuth 2.0 + RBAC + Audit Logging
+   710→Always: Helmet.js + CORS + Input Validation + HTTPS
+   711→Research 11
+   712→AI / ML TECH MAP
+   713→LLMs, Fine-tuning, Vision & NLP
+   714→AI / ML Technologies
+   715→LARGE LANGUAGE MODELS
+   716→OpenAI GPT
+   717→platform.openai.com/docs
+   718→PDF 37, Sec 2
+   719→Anthropic Claude
+   720→docs.anthropic.com
+   721→PDF 37 (ref)
+   722→Google Gemini
+   723→ai.google.dev/docs
+   724→PDF 37 (ref)
+   725→Meta Llama
+   726→llama.meta.com
+   727→PDF 37 (ref)
+   728→FINE-TUNING & TRAINING
+   729→OpenAI Fine-tuning
+   730→platform.openai.com/docs/gui..
+   731→PDF 37, Sec 2
+   732→Hugging Face
+   733→huggingface.co/docs/transfor..
+   734→PDF 37 (ref)
+   735→LoRA / QLoRA
+   736→arxiv.org/abs/2106.09685
+   737→PDF 37, Ref
+   738→MLflow
+   739→mlflow.org/docs/latest
+   740→PDF 38, Ref
+   741→RAG (RETRIEVAL-AUGMENTED GENERATION)
+   742→LangChain
+   743→python.langchain.com/docs
+   744→PDF 37 (ref)
+   745→LlamaIndex
+   746→docs.llamaindex.ai
+   747→PDF 37 (ref)
+   748→Pinecone
+   749→docs.pinecone.io
+   750→PDF 37 (ref)
+   751→ChromaDB
+   752→docs.trychroma.com
+   753→PDF 37 (ref)
+   754→COMPUTER VISION
+   755→OpenCV
+   756→docs.opencv.org
+   757→PDF 39, Ref
+   758→TensorFlow Vision
+   759→tensorflow.org/tutorials/loa..
+   760→PDF 39, Ref
+   761→PyTorch
+   762→pytorch.org/docs
+   763→PDF 39 (ref)
+   764→Hugging Face CV
+   765→huggingface.co/docs/transfor..
+   766→PDF 39, Ref
+   767→NATURAL LANGUAGE PROCESSING
+   768→spaCy
+   769→spacy.io
+   770→PDF 40, Ref
+   771→NLTK
+   772→nltk.org
+   773→PDF 40 (ref)
+   774→Hugging Face NLP
+   775→huggingface.co/learn/nlp-cou..
+   776→PDF 40, Ref
+   777→OpenAI Embeddings
+   778→platform.openai.com/docs/gui..
+   779→PDF 40, Sec 4
+   780→MLOps & DEPLOYMENT
+   781→MLflow
+   782→mlflow.org/docs/latest
+   783→PDF 38, Sec 3
+   784→DVC
+   785→dvc.org/doc
+   786→PDF 38 (ref)
+   787→Weights & Biases
+   788→docs.wandb.ai
+   789→PDF 38 (ref)
+   790→Google MLOps
+   791→cloud.google.com/architectur..
+   792→PDF 38, Ref
+   793→Research 12
+   794→AI / ML TECH MAP (continued)
+   795→Decision Guide & Integration Patterns
+   796→AI INTEGRATION PATTERNS
+   797→RAG Pattern
+   798→Retrieve docs -> Inject
+   799→into prompt -> Generate
+   800→PDF 37
+   801→Fine-tuning
+   802→Train on domain data
+   803→Custom behavior
+   804→PDF 37, Sec 2
+   805→Agent Pattern
+   806→LLM + Tools + Memory
+   807→Autonomous decisions
+   808→PDF 37 (ref)
+   809→AI/ML DECISION FLOW
+   810→Chatbot with docs? -> RAG (LangChain + Pinecone + OpenAI)
+   811→Custom behavior? -> Fine-tuning (OpenAI / Hugging Face)
+   812→Image processing? -> Computer Vision (OpenCV / TensorFlow)
+   813→Text analysis? -> NLP (spaCy / Hugging Face)
+   814→Recommendations? -> ML Pipeline (MLflow + scikit-learn)
+   815→Real-time AI? -> Edge ML (TensorFlow.js / ONNX)
+   816→Full MLOps? -> MLflow + DVC + W&B + CI/CD
+   817→Key: Start with pre-trained models. Fine-tune only when needed.
+   818→Use RAG before fine-tuning. It's cheaper and faster to iterate.
+   819→Research 13
+   820→CODING PRINCIPLES & BEST PRACTICES
+   821→The Foundation of Clean, Maintainable Code
+   822→CORE DESIGN PRINCIPLES
+   823→DRY
+   824→Don't Repeat Yourself
+   825→Duplication = maintenance
+   826→nightmare
+   827→PDF 21, 22
+   828→KISS
+   829→Keep It Simple, Stupid
+   830→Simple > Clever
+   831→PDF 21
+   832→YAGNI
+   833→You Aren't Gonna Need It
+   834→Don't build until needed
+   835→PDF 21
+   836→SoC
+   837→Separation of Concerns
+   838→Each module = one job
+   839→PDF 19, 21
+   840→SRP
+   841→Single Responsibility
+   842→One class = one reason
+   843→to change
+   844→PDF 19, 21
+   845→SOLID PRINCIPLES (All 5)
+   846→S - Single
+   847→Responsibility
+   848→One class, one job
+   849→PDF 19, Sec 8
+   850→O - Open/Closed
+   851→Open for extension,
+   852→closed for modification
+   853→PDF 19, Sec 8
+   854→L - Liskov
+   855→Substitution
+   856→Subtypes must be
+   857→substitutable
+   858→PDF 19, Sec 8
+   859→I - Interface
+   860→Segregation
+   861→Many small interfaces
+   862→> one large
+   863→PDF 19, Sec 8
+   864→D - Dependency
+   865→Inversion
+   866→Depend on abstractions
+   867→not concretions
+   868→PDF 19, Sec 8
+   869→OOP & FUNCTIONAL PRINCIPLES
+   870→Encapsulation
+   871→Hide internal state
+   872→Public API only
+   873→PDF 19, Sec 4
+   874→Inheritance
+   875→Reuse from parents
+   876→Use composition
+   877→over inheritance
+   878→PDF 19, Sec 5
+   879→Polymorphism
+   880→Same method,
+   881→different behavior
+   882→PDF 19, Sec 6
+   883→Pure Functions
+   884→Same input = same output
+   885→No side effects
+   886→PDF 22, Sec 3
+   887→Immutability
+   888→Don't modify data
+   889→Create new copies
+   890→PDF 22, Sec 3
+   891→CODE QUALITY PRACTICES
+   892→Boy Scout Rule
+   893→Leave code cleaner
+   894→than you found it
+   895→PDF 21
+   896→Fail Fast
+   897→Throw errors early
+   898→Don't mask failures
+   899→PDF 21
+   900→Defensive
+   901→Programming
+   902→Validate inputs
+   903→Handle edge cases
+   904→PDF 21
+   905→Convention over
+   906→Configuration
+   907→Follow framework
+   908→conventions
+   909→PDF 21
+   910→Law of Demeter
+   911→Don't talk to
+   912→strangers
+   913→Only talk to
+   914→neighbors
+   915→PDF 21
+   916→Research 14
+   917→CODING PRINCIPLES (continued)
+   918→Architecture & Organization Patterns
+   919→ARCHITECTURE PRINCIPLES
+   920→Composition over
+   921→Inheritance
+   922→Prefer composing
+   923→behaviors > extending
+   924→classes
+   925→PDF 19, 22
+   926→High Cohesion
+   927→Related things
+   928→together in one module
+   929→PDF 21, 33
+   930→Low Coupling
+   931→Modules independent
+   932→Minimal dependencies
+   933→PDF 21, 33
+   934→CODE ORGANIZATION & STRUCTURE
+   935→Atomic Design
+   936→Atoms -> Molecules
+   937→-> Organisms ->
+   938→Templates -> Pages
+   939→PDF 01, 03
+   940→Module System
+   941→One export per file
+   942→Clear public API
+   943→PDF 19, 21
+   944→Semantic
+   945→Codebase
+   946→Code reads like
+   947→English comments
+   948→meaningful names
+   949→PDF 21
+   950→ANTI-PATTERNS TO AVOID
+   951→God Object
+   952→One class does
+   953→everything
+   954→Fix: Apply SRP
+   955→PDF 21, Sec 6
+   956→Spaghetti
+   957→Code
+   958→Unstructured,
+   959→tangled code
+   960→Fix: Modularize
+   961→PDF 21, Sec 6
+   962→Golden Hammer
+   963→One tool for
+   964→everything
+   965→Fix: Choose right
+   966→tool
+   967→PDF 21, Sec 6
+   968→Premature
+   969→Optimization
+   970→Optimize before
+   971→needed
+   972→Fix: Profile first
+   973→PDF 21, Sec 6
+   974→Copy-Paste
+   975→Programming
+   976→Duplicate code
+   977→instead of abstraction
+   978→Fix: DRY + Functions
+   979→PDF 21
+   980→PRINCIPLES CHEAT SHEET
+   981→1. YAGNI: Don't build it until you need it
+   982→2. DRY: Don't repeat logic (but OK to repeat similar code if forced abstraction hurts clarity)
+   983→3. SOLID: Apply to every class, module, and function
+   984→4. KISS: Simple solution > Clever solution
+   985→5. SoC: Each module handles one concern
+   986→6. Fail Fast: Validate early, throw errors immediately
+   987→Research 15
+   988→WORLD CLASS COMPANIES
+   989→Architecture Patterns & Tech Studes to Study
+   990→NETFLIX
+   991→Microservices Pioneer
+   992→Architecture: 1000+ microservices
+   993→Stack: Java, Node.js, React, AWS
+   994→Scale: 200M+ users, 1B+ hours/week
+   995→Key: Chaos Engineering (Chaos Monkey)
+   996→CDN: Open Connect (custom CDN)
+   997→Study: netflix.github.io
+   998→PDF 33, 29
+   999→GOOGLE
+  1000→Search to Cloud
+  1001→Architecture: Monorepo + Microservices
+  1002→Stack: Go, Python, Java, GCP
+  1003→Scale: Billions of queries/day
+  1004→Key: Kubernetes (created by Google)
+  1005→SRE: Site Reliability Engineering
+  1006→Study: sre.google/sre-book/
+  1007→PDF 27, 44
+  1008→META (FACEBOOK)
+  1009→Social Scale
+  1010→Architecture: Monolith -> Microservices
+  1011→Stack: React (created), Hack, PHP
+  1012→Scale: 3B+ monthly users
+  1013→Key: React, GraphQL (created)
+  1014→Data: TAO (graph database)
+  1015→Study: engineering.fb.com
+  1016→PDF 03, 09
+  1017→UBER
+  1018→Real-time Systems
+  1019→Architecture: Event-driven, 1000+ services
+  1020→Stack: Go, Java, Python, Kafka
+  1021→Scale: 19M+ trips/day
+  1022→Key: Geospatial indexing, real-time matching
+  1023→Data: Schemaless (MySQL sharding)
+  1024→Study: eng.uber.com
+  1025→PDF 30, 33
+  1026→Research 16
+  1027→WORLD CLASS COMPANIES (continued)
+  1028→More Architectures & Study Resources
+  1029→STRIPE - API Design Gold Standard
+  1030→Architecture: API-first, microservices
+  1031→Stack: Ruby, Java, Go
+  1032→Scale: billions of API calls/day
+  1033→Key: Developer experience, API versioning
+  1034→Docs: Best-in-class API documentation
+  1035→Study: stripe.com/docs
+  1036→PDF 09
+  1037→SPOTIFY - Squad Model
+  1038→Architecture: Microservices + Squads
+  1039→Stack: Java, Python, GCP
+  1040→Scale: 500M+ users
+  1041→Key: Squad/tribe model, event-driven
+  1042→ML: Music recommendation pipeline
+  1043→Study: engineering.atspotify.com
+  1044→PDF 33, 38
+  1045→SHOPIFY - Commerce at Scale
+  1046→Architecture: Monolith -> Modular services
+  1047→Stack: Ruby on Rails, React, Go
+  1048→Scale: Black Friday, millions of RPS
+  1049→Key: Event-driven commerce
+  1050→Data: MySQL + Vitess sharding
+  1051→Study: shopify.engineering
+  1052→PDF 33, 23
+  1053→DISCORD - Real-time Messaging
+  1054→Architecture: Microservices, event-driven
+  1055→Stack: Elixir, Rust, Go
+  1056→Scale: 19M+ concurrent users
+  1057→Key: WebSocket, Rust migration
+  1058→Data: Cassandra + ScyllaDB
+  1059→Study: discord.com/blog
+  1060→PDF 30, 33
+  1061→FIGMA - Browser-based Design
+  1062→Architecture: Client-heavy, WebSocket
+  1063→Stack: C++ (compiled to WASM), JS
+  1064→Scale: Real-time collaboration
+  1065→Key: CRDTs for conflict resolution
+  1066→Perf: Browser-based performance
+  1067→Study: figma.com/blog
+  1068→PDF 23
+  1069→AIRBNB - Service-Oriented
+  1070→Architecture: Service-oriented (SOA)
+  1071→Stack: Ruby, Java, React
+  1072→Scale: 7M+ listings, 150M+ users
+  1073→Key: Design system (DLS), A/B testing
+  1074→Data: Distributed data platform
+  1075→Study: medium.com/airbnb-engineering
+  1076→PDF 23, 33
+  1077→STUDY RESOURCES
+  1078→System Design Primer
+  1079→github.com/donnemartin/ syst..
+  1080→PDF 23, Ref ByteByteGo
+  1081→bytebytego.com
+  1082→PDF 23, Ref High Scalability
+  1083→highscalability.com
+  1084→PDF 23, Ref Refactoring Guru
+  1085→refactoring.guru
+  1086→PDF 21, Ref Designing Data-Intensive■Applications
+  1087→dataintensive.net
+  1088→PDF 23, Ref
+  1089→Research 17
+  1090→INDUSTRY STANDARDS & BEST PRACTICESWhat Top Companies Follow
+  1091→TWELVE-FACTOR APP METHODOLOGY
+  1092→1. Codebase: One codebase in version control
+  1093→2. Dependencies: Explicitly declare dependencies
+  1094→3. Config: Store config in environment variables
+  1095→4. Backing Services: Treat as attached resources
+  1096→5. Build/Release/Run: Separate build and run stages
+  1097→6. Processes: Stateless, share-nothing
+  1098→7. Port Binding: Export services via port binding
+  1099→8. Concurrency: Scale out via processes
+  1100→9. Disposability: Fast startup, graceful shutdown
+  1101→10. Dev/Prod Parity: Keep environments similar
+  1102→11. Logs: Treat logs as event streams
+  1103→12. Admin Processes: Run admin as one-off tasks
+  1104→SITE RELIABILITY ENGINEERING (SRE)
+  1105→SLIs / SLOs / SLAs
+  1106→Service Level Indicators
+  1107→Objectives, Agreements
+  1108→PDF 44
+  1109→Error Budgets
+  1110→Allow controlled risk
+  1111→Balance velocity vs
+  1112→reliability
+  1113→PDF 44
+  1114→Toil Reduction
+  1115→Automate repetitive
+  1116→work, reduce manual
+  1117→intervention
+  1118→PDF 44
+  1119→DEPLOYMENT STRATEGIES
+  1120→Blue/Green
+  1121→Two identical environments
+  1122→Switch traffic instantly
+  1123→Zero downtime
+  1124→PDF 26
+  1125→Canary
+  1126→Roll out to small % first
+  1127→Monitor, then expand
+  1128→Gradual exposure
+  1129→PDF 26
+  1130→Rolling
+  1131→Replace instances one
+  1132→by one gradually
+  1133→Simple, low risk
+  1134→PDF 26
+  1135→API DESIGN STANDARDS
+  1136→RESTful Conventions
+  1137→GET /resources
+  1138→POST /resources
+  1139→GET /resources/:id
+  1140→PDF 09, Sec 2
+  1141→API Versioning
+  1142→/api/v1/resources
+  1143→Header versioning
+  1144→Backward compatible
+  1145→PDF 09, Sec 5
+  1146→Rate Limiting
+  1147→X-RateLimit headers
+  1148→429 Too Many Requests
+  1149→express-rate-limit
+  1150→PDF 09, Sec 6
+  1151→Research 18
+  1152→INDUSTRY STANDARDS (continued)
+  1153→Testing, Documentation & Team Practices
+  1154→TESTING STANDARDS
+  1155→Testing Pyramid
+  1156→Many unit tests
+  1157→Fewer integration
+  1158→Least E2E tests
+  1159→PDF 25, Sec 3
+  1160→Code Coverage
+  1161→Aim for 70-80%
+  1162→Not 100% (diminishing
+  1163→returns)
+  1164→PDF 25
+  1165→TDD Cycle
+  1166→Red (fail)
+  1167→Green (pass)
+  1168→Refactor (clean)
+  1169→PDF 25, Sec 7
+  1170→DOCUMENTATION STANDARDS
+  1171→README.md
+  1172→Project overview
+  1173→Setup instructions
+  1174→Usage examples
+  1175→PDF 24, Sec 6
+  1176→API Docs
+  1177→OpenAPI/Swagger
+  1178→Auto-generated
+  1179→Interactive testing
+  1180→PDF 09, Sec 7
+  1181→Changelog
+  1182→Semantic versioning
+  1183→User-facing changes
+  1184→Keep a Changelog
+  1185→PDF 24
+  1186→GIT & VERSION CONTROL STANDARDS
+  1187→Conventional
+  1188→Commits
+  1189→feat: / fix: / docs:
+  1190→chore: / refactor:
+  1191→PDF 10, Ref
+  1192→Branch Strategy
+  1193→main (production)
+  1194→develop (staging)
+  1195→feature/* branches
+  1196→PDF 10, Sec 5
+  1197→PR Best Practices
+  1198→Small, focused PRs
+  1199→Description + tests
+  1200→Code review required
+  1201→PDF 10, Sec 7
+  1202→CHAOS ENGINEERING & RESILIENCE
+  1203→Chaos Monkey
+  1204→Netflix tool
+  1205→Randomly kills
+  1206→instances in prod
+  1207→PDF 44
+  1208→Circuit Breaker
+  1209→Stop cascading
+  1210→failures, fallback
+  1211→mechanism
+  1212→PDF 33
+  1213→Retry with
+  1214→Backoff
+  1215→Exponential backoff
+  1216→Jitter for retries
+  1217→PDF 33
+  1218→Research 19
+  1219→HTML & CSS: The
+  1220→Skeleton of the Digital World
+  1221→Arc 1: The Awakening — Gate 1 of 46
+  1222→Rank: F → F+ · +100 XP · Skill: Frontend Foundatio
+  1223→ns
+  1224→The Developer System · Solo Leveling Style · All Content Verified Against Official Docs
+  1225→HTML & CSS: The Skeleton of the Digital World AI-Driven Full Stack Web Dev
+  1226→Page 2
+  1227→Table of Contents
+  1228→1. The System Awakens — Your First Quest
+  1229→2. HTML: The Skeleton of Every Website
+  1230→3. Semantic HTML: Giving Meaning to Structure
+  1231→4. CSS: The Skin That Makes It Beautiful
+  1232→5. The Box Model: How Everything Is Built
+  1233→6. Flexbox: The Modern Layout System
+  1234→7. CSS Grid: Two-Dimensional Power
+  1235→8. Responsive Design: One Site, Every Screen
+  1236→9. CSS Animations: Bringing It to Life
+  1237→10. Your First Project: The Shadow Soldier
+  1238→ THE SYSTEM SAYS
+  1239→"You woke up one day and the world looked different. Code wasn't just text anymore. It was power.
+  1240→Every HTML tag was a bone. Every CSS property was skin. The System had appeared." — The
+  1241→Developer System
+  1242→1. The System Awakens — Your First Quest
+  1243→You were nobody. A regular person with no special abilities. Then one day, you sat down at a computer,
+  1244→opened a terminal, and a message appeared:
+  1245→ SYSTEM NOTIFICATION
+  1246→NEW QUEST AVAILABLE
+  1247→Quest: Build Your First Webpage
+  1248→Reward: +100 Developer XP
+  1249→Rank Required: F (You are here)
+  1250→Proceed? (Y/N)
+  1251→This is the beginning of your journey. Like Sung Jin-Woo waking up in the hospital after the Double
+  1252→Dungeon, you are waking up to a new reality. The System has noticed you. And it has plans.
+  1253→What is Web Development?
+  1254→Every website you have ever visited — YouTube, Instagram, Google — is built with three core
+  1255→technologies:
+  1256→1. HTML — The skeleton (structure)
+  1257→2. CSS — The skin (appearance)
+  1258→3. JavaScript — The blood (behavior)
+  1259→You will master all three. But first, you must learn the skeleton.
+  1260→2. HTML: The Skeleton of Every Website
+  1261→HTML & CSS: The Skeleton of the Digital World AI-Driven Full Stack Web Dev
+  1262→Page 3
+  1263→ THE SYSTEM SAYS
+  1264→"Every human has bones. Every website has HTML. Without it, nothing stands. Not the text, not the
+  1265→images, not the buttons. HTML is the foundation of everything you see on screen." — The System
+  1266→What Is HTML?
+  1267→HTML stands for HyperText Markup Language. It is NOT a programming language — it is a markup
+  1268→language. It tells the browser: "This is a heading. This is a paragraph. This is an image."
+  1269→Think of HTML as the architectural blueprint of a building. It defines where the walls go, where the doors
+  1270→are, where the windows sit. Without it, you just have a pile of materials.
+  1271→Your First HTML Document
+  1272→<!DOCTYPE html>
+  1273→<html lang="en">
+  1274→<head>
+  1275→<meta charset="UTF-8">
+  1276→<meta name="viewport" content="width=device-width, initial-scale=1.0">
+  1277→<title>My First Webpage</title>
+  1278→</head>
+  1279→<body>
+  1280→<h1>Hello, World!</h1>
+  1281→<p>This is my first webpage.</p>
+  1282→</body>
+  1283→</html>
+  1284→Let us break this down:
+  1285→<!DOCTYPE html> — Tells the browser "This is HTML5." Always put this first.
+  1286→<html lang="en"> — The root element. Everything goes inside this.
+  1287→<head> — Metadata. The browser reads this but users do not see it.
+  1288→<body> — Everything the user sees goes here.
+  1289→Essential HTML Elements
+  1290→Element What It Does Example
+  1291→<h1> to <h6> Headings (h1 = biggest, h6 = smallest) <h1>Main Title</h1>
+  1292→<p> Paragraph of text <p>This is a paragraph.</p>
+  1293→<a> Link to another page <a href="url">Click me</a>
+  1294→<img> Display an image <img src="photo.jpg" alt="desc">
+  1295→<div> Generic container (block) <div>Groups content</div>
+  1296→<span> Generic container (inline) <span>Inline text</span>
+  1297→<ul> <ol> Unordered/ordered list <ul><li>Item</li></ul>
+  1298→<button> Clickable button <button>Click me</button>
+  1299→ TIP
+  1300→TIP: HTML elements are case-insensitive, but lowercase is the convention. Always use lowercase.
+  1301→HTML & CSS: The Skeleton of the Digital World AI-Driven Full Stack Web Dev
+  1302→Page 4
+  1303→3. Semantic HTML: Giving Meaning to Structure
+  1304→ THE SYSTEM SAYS
+  1305→"In the early days, developers used <div> for everything. Like building a body with only one type of
+  1306→bone. But the human body has skulls, ribs, femurs — each with a purpose. Semantic HTML gives
+  1307→your webpage that same clarity." — The System
+  1308→Semantic elements tell the browser (and screen readers, and search engines) what the content IS, not
+  1309→just where it goes.
+  1310→Semantic Element What It Means When to Use
+  1311→<header> Introductory content or navigation Top of page or section
+  1312→<nav> Navigation links Main menu, sidebar links
+  1313→<main> Main content of the page Only one per page
+  1314→<article> Self-contained content Blog posts, news articles
+  1315→<section> Thematic grouping of content Chapters, tab panels
+  1316→<aside> Content tangentially related Sidebars, callouts
+  1317→<footer> Footer information Bottom of page or section
+  1318→<figure> Illustration with caption Images, code snippets
+  1319→ BEST PRACTICE
+  1320→BEST PRACTICE: Always use semantic elements instead of generic <div> and <span>. It improves
+  1321→accessibility, SEO, and code readability.
+  1322→HTML & CSS: The Skeleton of the Digital World AI-Driven Full Stack Web Dev
+  1323→Page 5
+  1324→4. CSS: The Skin That Makes It Beautiful
+  1325→ THE SYSTEM SAYS
+  1326→"Bones are useless without skin. A skeleton without flesh is terrifying, not functional. CSS is the skin
+  1327→of the web — it makes things visible, beautiful, alive." — The System
+  1328→What Is CSS?
+  1329→CSS stands for Cascading Style Sheets. It controls how HTML elements look — colors, fonts, spacing,
+  1330→layout, animations.
+  1331→There are three ways to add CSS:
+  1332→1. Inline: <p style="color: red;"> — Not recommended
+  1333→2. Internal: Inside a <style> tag in <head> — OK for single pages
+  1334→3. External: A separate .css file — recommended for all projects
+  1335→/* styles.css */
+  1336→body {
+  1337→font-family: Arial, sans-serif;
+  1338→background-color: #f8fafc;
+  1339→color: #1e293b;
+  1340→}
+  1341→h1 {
+  1342→color: #6366f1;
+  1343→font-size: 2.5rem;
+  1344→}
+  1345→.card {
+  1346→background: white;
+  1347→border-radius: 8px;
+  1348→padding: 1rem;
+  1349→box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  1350→}
+  1351→ TIP
+  1352→TIP: CSS stands for Cascading Style Sheets. "Cascading" means later rules can override earlier
+  1353→ones. Specificity determines which rule wins.
+  1354→HTML & CSS: The Skeleton of the Digital World AI-Driven Full Stack Web Dev
+  1355→Page 6
+  1356→5. The Box Model: How Everything Is Built
+  1357→ THE SYSTEM SAYS
+  1358→"Every element on a webpage is a box. Even text is a box. Even an image is a box inside a box. The
+  1359→Box Model is the fundamental law of CSS geometry." — The System
+  1360→Every HTML element is a rectangular box with four layers:
+  1361→Content Padding Border Margin
+  1362→Layer What It Is Controls
+  1363→Content The actual text/image width, height
+  1364→Padding Space inside the border Inner spacing
+  1365→Border The visible edge Thickness, style, color
+  1366→Margin Space outside the border Outer spacing between elements
+  1367→box-sizing: border-box
+  1368→By default, CSS uses content-box sizing — padding and border are ADDED to the width. This is
+  1369→confusing. Use border-box instead:
+  1370→*, *::before, *::after {
+  1371→box-sizing: border-box;
+  1372→}
+  1373→/* Now width includes padding and border */
+  1374→.card {
+  1375→width: 300px;
+  1376→padding: 20px;
+  1377→border: 2px solid black;
+  1378→/* Total width = 300px (not 344px) */
+  1379→}
+  1380→ BEST PRACTICE
+  1381→BEST PRACTICE: Always set box-sizing: border-box on all elements. It makes layout calculations
+  1382→predictable and intuitive.
+  1383→HTML & CSS: The Skeleton of the Digital World AI-Driven Full Stack Web Dev
+  1384→Page 7
+  1385→6. Flexbox: The Modern Layout System
+  1386→ THE SYSTEM SAYS
+  1387→"Before Flexbox, developers used floats, clearfixes, and table hacks to layout pages. It was like
+  1388→fighting with your bare hands against a Dragon-rank Gate. Flexbox is your first weapon." — The
+  1389→System
+  1390→Flexbox is a one-dimensional layout method — it arranges items in a row OR a column (not both at once).
+  1391→It is the go-to for most modern layouts.
+  1392→.container {
+  1393→display: flex;
+  1394→justify-content: center; /* Horizontal alignment */
+  1395→align-items: center; /* Vertical alignment */
+  1396→gap: 1rem; /* Space between items */
+  1397→flex-wrap: wrap; /* Allow wrapping */
+  1398→}
+  1399→Property Values What It Does
+  1400→justify-content flex-start, center, space-between, space-around,
+  1401→space-evenly
+  1402→Horizontal alignment
+  1403→align-items flex-start, center, stretch, flex-end Vertical alignment
+  1404→flex-direction row, column, row-reverse, column-reverse Main axis direction
+  1405→flex-wrap nowrap, wrap, wrap-reverse Allow items to wrap
+  1406→gap 1rem, 10px, etc. Space between items
+  1407→ TIP
+  1408→TIP: Flexbox is ONE-dimensional (row OR column). If you need both dimensions at once, use CSS
+  1409→Grid instead.
+  1410→HTML & CSS: The Skeleton of the Digital World AI-Driven Full Stack Web Dev
+  1411→Page 8
+  1412→7. CSS Grid: Two-Dimensional Power
+  1413→ THE SYSTEM SAYS
+  1414→"Flexbox is a sword. CSS Grid is a battlefield. Flexbox arranges items in one direction. Grid arranges
+  1415→them in rows AND columns simultaneously. Two dimensions. Total control." — The System
+  1416→.grid {
+  1417→display: grid;
+  1418→grid-template-columns: repeat(3, 1fr);
+  1419→gap: 1rem;
+  1420→}
+  1421→/* Responsive grid */
+  1422→.responsive {
+  1423→display: grid;
+  1424→grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  1425→gap: 1rem;
+  1426→}
+  1427→The fr unit stands for "fraction." repeat(3, 1fr) means "three equal columns." auto-fit with minmax creates
+  1428→responsive grids without media queries.
+  1429→ BEST PRACTICE
+  1430→BEST PRACTICE: Use Flexbox for one-dimensional layouts (navbars, card rows). Use Grid for
+  1431→two-dimensional layouts (page layouts, dashboards).
+  1432→HTML & CSS: The Skeleton of the Digital World AI-Driven Full Stack Web Dev
+  1433→Page 9
+  1434→8. Responsive Design: One Site, Every Screen
+  1435→ THE SYSTEM SAYS
+  1436→"Your website will be viewed on phones, tablets, laptops, and giant monitors. If it only looks good on
+  1437→YOUR screen, you have failed. Responsive design is non-negotiable." — The System
+  1438→/* Mobile first approach */
+  1439→.container {
+  1440→padding: 1rem;
+  1441→}
+  1442→/* Tablet */
+  1443→@media (min-width: 768px) {
+  1444→.container {
+  1445→padding: 2rem;
+  1446→}
+  1447→}
+  1448→/* Desktop */
+  1449→@media (min-width: 1024px) {
+  1450→.container {
+  1451→max-width: 1200px;
+  1452→margin: 0 auto;
+  1453→}
+  1454→}
+  1455→ BEST PRACTICE
+  1456→BEST PRACTICE: Design mobile-first. Start with the smallest screen and add breakpoints for larger
+  1457→screens. This forces you to prioritize content.
+  1458→HTML & CSS: The Skeleton of the Digital World AI-Driven Full Stack Web Dev
+  1459→Page 10
+  1460→9. CSS Animations: Bringing It to Life
+  1461→ THE SYSTEM SAYS
+  1462→"Static skeletons are boring. CSS animations bring them to life. Transitions for smooth changes.
+  1463→Keyframes for complex sequences. Motion is the difference between a website and an experience."
+  1464→— The System
+  1465→Transitions
+  1466→.button {
+  1467→background: #6366f1;
+  1468→color: white;
+  1469→transition: all 0.3s ease;
+  1470→}
+  1471→.button:hover {
+  1472→background: #4f46e5;
+  1473→transform: translateY(-2px);
+  1474→box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  1475→}
+  1476→Keyframe Animations
+  1477→@keyframes fadeIn {
+  1478→from { opacity: 0; transform: translateY(20px); }
+  1479→to { opacity: 1; transform: translateY(0); }
+  1480→}
+  1481→.animate-in {
+  1482→animation: fadeIn 0.5s ease forwards;
+  1483→}
+  1484→HTML & CSS: The Skeleton of the Digital World AI-Driven Full Stack Web Dev
+  1485→Page 11
+  1486→10. Your First Project: The Shadow Soldier
+  1487→ THE SYSTEM SAYS
+  1488→"You have learned the basics. Now it is time to build something. Not a masterpiece. Not a portfolio.
+  1489→Just your first shadow soldier — proof that you can summon something from nothing." — The
+  1490→System Quest: Build a personal portfolio page with:
+  1491→1. A header with your name and a navigation menu
+  1492→2. An "About Me" section with a paragraph about yourself
+  1493→3. A "Projects" section with at least 3 project cards
+  1494→4. A footer with your social links
+  1495→5. Responsive layout using Flexbox or Grid
+  1496→ SYSTEM NOTIFICATION
+  1497→QUEST COMPLETE: HTML & CSS Fundamentals
+  1498→+100 Developer XP
+  1499→Skill Unlocked: Frontend Foundations
+  1500→Rank: F → F+
+  1501→New Title: "The Awakened"
+  1502→The System has noticed your potential.
+  1503→Your next Gate awaits: JavaScript.
+  1504→HTML & CSS: The Skeleton of the Digital World AI-Driven Full Stack Web Dev
+  1505→Page 12
+  1506→References & Official Sources
+  1507→All information in this document has been verified against official documentation.
+  1508→1. MDN HTML Documentation
+  1509→https://developer.mozilla.org/en-US/docs/Web/HTML
+  1510→2. MDN CSS Documentation
+  1511→https://developer.mozilla.org/en-US/docs/Web/CSS
+  1512→3. MDN Flexbox Guide
+  1513→https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_flexible_box_layout
+  1514→4. MDN CSS Grid Guide
+  1515→https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_grid_layout
+  1516→5. MDN Responsive Design
+  1517→https://developer.mozilla.org/en-US/docs/Learn/CSS/CSS_layout/Responsive_Design
+  1518→6. MDN CSS Animations
+  1519→https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_animations
+  1520→7. W3C HTML5 Specification
+  1521→https://www.w3.org/TR/html52/
+  1522→JavaScript: The Blood
+  1523→That Flows Through Everything
+  1524→Arc 1: The Awakening — Gate 2 of 46
+  1525→Rank: F+ → E · +150 XP · Skill: Dynamic Programmin
+  1526→g
+  1527→The Developer System · Solo Leveling Style · All Content Verified Against Official Docs
+  1528→JavaScript: The Blood That Flows Through Everything AI-Driven Full Stack Web Dev
+  1529→Page 2
+  1530→Table of Contents
+  1531→1. The System Awakens Again — A New Quest
+  1532→2. What is JavaScript?
+  1533→3. Variables — Storing Power
+  1534→4. Data Types — The Building Blocks
+  1535→5. Functions — Your Weapons
+  1536→6. Arrays & Objects — Inventory System
+  1537→7. DOM Manipulation — Changing Reality
+  1538→8. Events — Reacting to the World
+  1539→9. Async JavaScript — Patience & Power
+  1540→10. ES6+ — Modern Techniques
+  1541→11. Your Quest: Build an Interactive App
+  1542→ THE SYSTEM SAYS
+  1543→"HTML gives the body. CSS gives the skin. But JavaScript? JavaScript gives the soul. Without it,
+  1544→your website is just a statue — beautiful, but lifeless." — The Developer System
+  1545→1. The System Awakens Again — A New Quest
+  1546→You have learned the skeleton and the skin. But a body without blood cannot move. The System has
+  1547→detected your progress and is unlocking a new power:
+  1548→ SYSTEM NOTIFICATION
+  1549→NEW QUEST AVAILABLE
+  1550→Quest: Master JavaScript Fundamentals
+  1551→Reward: +150 Developer XP
+  1552→Rank Required: F+
+  1553→Skill to Unlock: Dynamic Programming
+  1554→Proceed? (Y/N)
+  1555→Like Sung Jin-Woo gaining the ability to extract shadows, you are about to gain the ability to make your
+  1556→websites think, react, and breathe.
+  1557→2. What is JavaScript?
+  1558→JavaScript is a high-level, interpreted programming language that was created by Brendan Eich in 1995 at
+  1559→Netscape. Despite its name, it has nothing to do with Java.
+  1560→JavaScript runs in the browser, meaning your code executes on the user's computer. This makes it
+  1561→incredibly powerful — you can create interactive experiences without needing to communicate with a
+  1562→server for every action.
+  1563→JavaScript: The Blood That Flows Through Everything AI-Driven Full Stack Web Dev
+  1564→Page 3
+  1565→ SYSTEM NOTIFICATION
+  1566→SYSTEM NOTE
+  1567→JavaScript is the ONLY language that runs natively in all web browsers.
+  1568→With Node.js, it can also run on servers.
+  1569→This makes it the most versatile language in web development.
+  1570→3. Variables — Storing Power
+  1571→Variables are containers for storing data values. In JavaScript, you have three ways to declare variables:
+  1572→Keyword Scope Reassignable Hoisted Use Case
+  1573→var Function Yes Yes (undefined) Legacy code only
+  1574→let Block Yes Yes (TDZ) Values that change
+  1575→const Block No Yes (TDZ) Values that stay the
+  1576→same
+  1577→// var — function scoped, can be reassigned and redeclared
+  1578→var name = "Sung Jin-Woo";
+  1579→var name = "Shadow Monarch"; // allowed
+  1580→// let — block scoped, can be reassigned but not redeclared
+  1581→let level = 1;
+  1582→level = 2; // allowed
+  1583→// let level = 3; // ERROR: cannot redeclare
+  1584→// const — block scoped, cannot be reassigned or redeclared
+  1585→const RANK = "S-Rank";
+  1586→// RANK = "Shadow Monarch"; // ERROR: cannot reassign
+  1587→Pro Tip: Always use const by default. Only use let when you know the value will change. Never use var
+  1588→in modern code.
+  1589→4. Data Types — The Building Blocks
+  1590→JavaScript has eight data types, divided into two categories:
+  1591→Category Types Example
+  1592→Primitive String, Number, Boolean, null, undefined,
+  1593→Symbol, BigInt
+  1594→"Hello", 42, true, null
+  1595→Non-Primitive Object, Array, Function {name: "Jin-Woo"}, [1,2,3]
+  1596→JavaScript: The Blood That Flows Through Everything AI-Driven Full Stack Web Dev
+  1597→Page 4
+  1598→// Primitives
+  1599→const name = "Sung Jin-Woo"; // String
+  1600→const level = 99; // Number
+  1601→const isShadowMonarch = true; // Boolean
+  1602→const emptyValue = null; // null
+  1603→let notDefined; // undefined
+  1604→// Non-primitives
+  1605→const hunter = {
+  1606→name: "Sung Jin-Woo",
+  1607→level: 99,
+  1608→rank: "S"
+  1609→};
+  1610→const inventory = ["sword", "armor", "potion"];
+  1611→5. Functions — Your Weapons
+  1612→Functions are reusable blocks of code. In Solo Leveling terms, they are your weapons — you forge them
+  1613→once and use them in every battle.
+  1614→// Function Declaration
+  1615→function fightMonster(monster, damage) {
+  1616→return `${monster} took ${damage} damage!`;
+  1617→}
+  1618→// Function Expression
+  1619→const heal = function(amount) {
+  1620→return `Healed ${amount} HP`;
+  1621→};
+  1622→// Arrow Function (ES6+)
+  1623→const calculateXP = (level) => level * 100;
+  1624→console.log(fightMonster("Goblin", 50));
+  1625→console.log(heal(30));
+  1626→console.log(calculateXP(10));
+  1627→Parameters vs Arguments
+  1628→Parameters are the variables listed in the function definition. Arguments are the actual values passed
+  1629→when calling the function.
+  1630→// a and b are PARAMETERS
+  1631→function add(a, b) {
+  1632→return a + b;
+  1633→}
+  1634→// 5 and 3 are ARGUMENTS
+  1635→add(5, 3); // returns 8
+  1636→6. Arrays & Objects — Inventory System
+  1637→ THE SYSTEM SAYS
+  1638→"Every hunter has an inventory. Arrays are your item slots — ordered, indexed, and ready to use.
+  1639→Objects are your equipment — each with specific properties and values." — The System
+  1640→JavaScript: The Blood That Flows Through Everything AI-Driven Full Stack Web Dev
+  1641→Page 5
+  1642→Array Methods
+  1643→Method What It Does Returns
+  1644→push(item) Adds item to end New length
+  1645→pop() Removes last item Removed item
+  1646→map(fn) Transforms each item New array
+  1647→filter(fn) Keeps items matching condition New array
+  1648→find(fn) Finds first match Item or undefined
+  1649→reduce(fn, init) Reduces to single value Accumulated value
+  1650→forEach(fn) Runs function on each item undefined
+  1651→const inventory = ["sword", "shield", "potion"];
+  1652→// Map — transform items
+  1653→const upgraded = inventory.map(item => `Enhanced ${item}`);
+  1654→// ["Enhanced sword", "Enhanced shield", "Enhanced potion"]
+  1655→// Filter — keep specific items
+  1656→const numbers = [1, 2, 3, 4, 5, 6];
+  1657→const evens = numbers.filter(n => n % 2 === 0);
+  1658→// [2, 4, 6]
+  1659→// Reduce — combine into single value
+  1660→const total = numbers.reduce((sum, n) => sum + n, 0);
+  1661→// 21
+  1662→Objects
+  1663→const hunter = {
+  1664→name: "Sung Jin-Woo",
+  1665→level: 99,
+  1666→skills: ["Shadow Exchange", "Ruler's Authority"],
+  1667→getStatus() {
+  1668→return `${this.name} — Level ${this.level}`;
+  1669→}
+  1670→};
+  1671→console.log(hunter.getStatus());
+  1672→// "Sung Jin-Woo — Level 99"
+  1673→7. DOM Manipulation — Changing Reality
+  1674→The Document Object Model (DOM) is a tree-like representation of your HTML page. JavaScript can read
+  1675→and modify every element in this tree.
+  1676→ BOSS FIGHT
+  1677→BOSS FIGHT: The DOM is one of the most important concepts in frontend development.
+  1678→Master it, and you can change anything on screen dynamically.
+  1679→JavaScript: The Blood That Flows Through Everything AI-Driven Full Stack Web Dev
+  1680→Page 6
+  1681→// Select elements
+  1682→const title = document.getElementById("title");
+  1683→const buttons = document.querySelectorAll(".btn");
+  1684→// Change content
+  1685→title.textContent = "Shadow Monarch";
+  1686→title.innerHTML = "<em>Shadow Monarch</em>";
+  1687→// Change styles
+  1688→title.style.color = "#6366F1";
+  1689→title.style.fontSize = "2rem";
+  1690→// Add/remove classes
+  1691→title.classList.add("active");
+  1692→title.classList.remove("hidden");
+  1693→title.classList.toggle("visible");
+  1694→Selector Method Returns Use Case
+  1695→getElementById() Single element Unique ID
+  1696→querySelector() First match CSS selector
+  1697→querySelectorAll() NodeList Multiple elements
+  1698→getElementsByClassName() HTMLCollection By class name
+  1699→8. Events — Reacting to the World
+  1700→Events are how your code responds to user interactions — clicks, key presses, form submissions, and
+  1701→more.
+  1702→const btn = document.querySelector("#fightBtn");
+  1703→// Click event
+  1704→btn.addEventListener("click", () => {
+  1705→console.log("Battle started!");
+  1706→});
+  1707→// Keyboard event
+  1708→document.addEventListener("keydown", (e) => {
+  1709→if (e.key === "Enter") {
+  1710→console.log("Attack!");
+  1711→}
+  1712→});
+  1713→// Form submission
+  1714→const form = document.querySelector("#loginForm");
+  1715→form.addEventListener("submit", (e) => {
+  1716→e.preventDefault(); // stops page reload
+  1717→const data = new FormData(form);
+  1718→console.log(Object.fromEntries(data));
+  1719→});
+  1720→ SYSTEM NOTIFICATION
+  1721→EVENT FLOW
+  1722→1. Event occurs (user clicks button)
+  1723→2. Event travels DOWN from window to target (capturing)
+  1724→3. Event reaches the target element
+  1725→4. Event travels UP from target to window (bubbling)
+  1726→5. Your event handler runs
+  1727→JavaScript: The Blood That Flows Through Everything AI-Driven Full Stack Web Dev
+  1728→Page 7
+  1729→9. Async JavaScript — Patience & Power
+  1730→ THE SYSTEM SAYS
+  1731→"Not every attack lands instantly. Some skills have cooldowns. Asynchronous JavaScript lets your
+  1732→code wait for operations — API calls, file reads, timers — without freezing everything else." — The
+  1733→System
+  1734→Promises
+  1735→const fetchHunter = () => {
+  1736→return new Promise((resolve, reject) => {
+  1737→setTimeout(() => {
+  1738→resolve({ name: "Jin-Woo", level: 99 });
+  1739→}, 1000);
+  1740→});
+  1741→};
+  1742→fetchHunter()
+  1743→.then(hunter => console.log(hunter))
+  1744→.catch(err => console.error(err));
+  1745→Async/Await
+  1746→async function getHunter() {
+  1747→try {
+  1748→const response = await fetch("/api/hunter");
+  1749→const hunter = await response.json();
+  1750→console.log(hunter);
+  1751→} catch (error) {
+  1752→console.error("Failed to fetch:", error);
+  1753→}
+  1754→}
+  1755→getHunter();
+  1756→Pro Tip: Always use try/catch with async/await. Unhandled promise rejections crash Node.js apps and
+  1757→cause silent failures in browsers.
+  1758→10. ES6+ — Modern Techniques
+  1759→ECMAScript 2015 (ES6) and later versions introduced powerful features that make JavaScript cleaner and
+  1760→more expressive.
+  1761→JavaScript: The Blood That Flows Through Everything AI-Driven Full Stack Web Dev
+  1762→Page 8
+  1763→// Template Literals
+  1764→const name = "Jin-Woo";
+  1765→const msg = `Hello, ${name}!`;
+  1766→// Destructuring
+  1767→const { level, rank } = hunter;
+  1768→const [first, second] = inventory;
+  1769→// Spread Operator
+  1770→const newInventory = [...inventory, "scroll"];
+  1771→const updatedHunter = { ...hunter, level: 100 };
+  1772→// Optional Chaining
+  1773→const city = hunter?.address?.city ?? "Unknown";
+  1774→// Nullish Coalescing
+  1775→const power = hunter.power ?? 100;
+  1776→11. Your Quest: Build an Interactive App
+  1777→ BOSS FIGHT
+  1778→BOSS FIGHT: Build a "Shadow Army Manager" — a single-page app where users can:
+  1779→1. Add shadow soldiers with name and level
+  1780→2. Display them in a list
+  1781→3. Remove soldiers from the list
+  1782→4. Calculate total army power
+  1783→Use DOM manipulation, event listeners, and array methods.
+  1784→ SYSTEM NOTIFICATION
+  1785→QUEST COMPLETE: JavaScript Fundamentals
+  1786→+150 Developer XP
+  1787→Skill Unlocked: Dynamic Programming
+  1788→Rank: F+ → E
+  1789→New Title: "The Blood Weaver"
+  1790→Your code now has a pulse.
+  1791→The next Gate awaits: React.
+  1792→JavaScript: The Blood That Flows Through Everything AI-Driven Full Stack Web Dev
+  1793→Page 9
+  1794→References & Official Sources
+  1795→All information in this document has been verified against official documentation.
+  1796→1. MDN JavaScript Guide
+  1797→https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide
+  1798→2. MDN async/await
+  1799→https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Asynchronous/Promises
+  1800→3. JavaScript.info
+  1801→https://javascript.info/
+  1802→4. ECMAScript Language Specification
+  1803→https://tc39.es/ecma262/
+  1804→5. MDN DOM Manipulation
+  1805→https://developer.mozilla.org/en-US/docs/Web/API/Document_Object_Model
+  1806→6. MDN Events Reference
+  1807→https://developer.mozilla.org/en-US/docs/Web/Events
+  1808→React: Summoning
+  1809→Your First Companion
+  1810→Arc 1: The Awakening — Gate 3 of 46
+  1811→Rank: E → D · +200 XP · Skill: Component Architect
+  1812→ure
+  1813→The Developer System · Solo Leveling Style · All Content Verified Against Official Docs
+  1814→React: Summoning Your First Companion AI-Driven Full Stack Web Dev
+  1815→Page 2
+  1816→Table of Contents
+  1817→1. A New Gate Opens — The Summoning
+  1818→2. What is React?
+  1819→3. JSX — HTML Meets JavaScript
+  1820→4. Components — Your Shadows
+  1821→5. Props — Passing Information
+  1822→6. State — The Memory System
+  1823→7. useEffect — Side Effects
+  1824→8. Handling Events & Conditional Rendering
+  1825→9. Lists & Keys
+  1826→10. Setting Up Your First React Project
+  1827→11. Your Quest: Build a Hunter Dashboard
+  1828→ THE SYSTEM SAYS
+  1829→"You have mastered HTML, CSS, and JavaScript. Now it is time to summon your first companion.
+  1830→React is not just a library — it is a contract between you and the UI. When state changes, React
+  1831→rebuilds reality." — The Developer System
+  1832→1. A New Gate Opens — The Summoning
+  1833→ SYSTEM NOTIFICATION
+  1834→NEW QUEST AVAILABLE
+  1835→Quest: Master React Fundamentals
+  1836→Reward: +200 Developer XP
+  1837→Rank Required: E
+  1838→Skill to Unlock: Component Architecture
+  1839→Proceed? (Y/N)
+  1840→Like a shadow soldier responding to the Shadow Monarch's call, React components respond to state
+  1841→changes. When you tell React something changed, it rebuilds that part of the UI automatically.
+  1842→2. What is React?
+  1843→React is a JavaScript library created by Meta (Facebook) in 2013. It is used for building user interfaces,
+  1844→especially single-page applications where the UI updates dynamically without page reloads.
+  1845→Feature Description
+  1846→Component-Based UI is built from small, reusable pieces
+  1847→Virtual DOM Efficiently updates only what changed
+  1848→Declarative You describe WHAT the UI should look like
+  1849→Unidirectional Data Data flows parent → child via props
+  1850→Hooks Use state and lifecycle in functional components
+  1851→React: Summoning Your First Companion AI-Driven Full Stack Web Dev
+  1852→Page 3
+  1853→3. JSX — HTML Meets JavaScript
+  1854→JSX is a syntax extension that looks like HTML but is actually JavaScript. It gets compiled to regular
+  1855→JavaScript function calls.
+  1856→// JSX — looks like HTML, works like JS
+  1857→const element = (
+  1858→<div className="hunter-card">
+  1859→<h1>Sung Jin-Woo</h1>
+  1860→<p>Level: 99</p>
+  1861→<p>Rank: S</p>
+  1862→</div>
+  1863→);
+  1864→// It compiles to:
+  1865→const element = React.createElement(
+  1866→"div",
+  1867→{ className: "hunter-card" },
+  1868→React.createElement("h1", null, "Sung Jin-Woo"),
+  1869→React.createElement("p", null, "Level: 99"),
+  1870→React.createElement("p", null, "Rank: S")
+  1871→);
+  1872→ SYSTEM NOTIFICATION
+  1873→JSX RULES
+  1874→1. Must return a single root element (use fragment if needed)
+  1875→2. All tags must be closed (self-closing: tag /)
+  1876→3. className instead of class
+  1877→4. JavaScript expressions use curly braces: {variable}
+  1878→4. Components — Your Shadows
+  1879→ THE SYSTEM SAYS
+  1880→"Every shadow soldier is a piece of your power given form. Every React component is a piece of your
+  1881→UI given form. Create them wisely, and they will fight for you in every render." — The System
+  1882→React: Summoning Your First Companion AI-Driven Full Stack Web Dev
+  1883→Page 4
+  1884→// HunterCard.jsx — A functional component
+  1885→function HunterCard({ name, level, rank }) {
+  1886→return (
+  1887→<div className="hunter-card">
+  1888→<h2>{name}</h2>
+  1889→<p>Level: {level}</p>
+  1890→<span className={`rank rank-${rank.toLowerCase()}`}>
+  1891→{rank}-Rank
+  1892→</span>
+  1893→</div>
+  1894→);
+  1895→}
+  1896→// Using the component
+  1897→function App() {
+  1898→return (
+  1899→<div>
+  1900→<HunterCard name="Sung Jin-Woo" level={99} rank="S" />
+  1901→<HunterCard name="Cha Hae-In" level={85} rank="A" />
+  1902→</div>
+  1903→);
+  1904→}
+  1905→5. Props — Passing Information
+  1906→Props (properties) are how data flows from parent to child components. They are read-only — a child
+  1907→component cannot modify its own props.
+  1908→// Parent passes props
+  1909→<HunterCard name="Jin-Woo" level={99} />
+  1910→// Child receives props
+  1911→function HunterCard({ name, level }) {
+  1912→return <div>{name} — Level {level}</div>;
+  1913→}
+  1914→// Default props
+  1915→function HunterCard({ name, level = 1, rank = "F" }) {
+  1916→return (
+  1917→<div>
+  1918→<h3>{name}</h3>
+  1919→<p>Lv.{level} — {rank}-Rank</p>
+  1920→</div>
+  1921→);
+  1922→}
+  1923→6. State — The Memory System
+  1924→State is data that belongs to a component and changes over time. When state changes, React re-renders
+  1925→the component.
+  1926→React: Summoning Your First Companion AI-Driven Full Stack Web Dev
+  1927→Page 5
+  1928→import { useState } from "react";
+  1929→function HunterCounter() {
+  1930→const [count, setCount] = useState(0);
+  1931→return (
+  1932→<div>
+  1933→<p>Monsters Defeated: {count}</p>
+  1934→<button onClick={() => setCount(count + 1)}>
+  1935→Attack!
+  1936→</button>
+  1937→<button onClick={() => setCount(0)}>
+  1938→Reset
+  1939→</button>
+  1940→</div>
+  1941→);
+  1942→}
+  1943→ BOSS FIGHT
+  1944→BOSS FIGHT: State rules:
+  1945→1. Never modify state directly (use the setter function)
+  1946→2. State updates are asynchronous — the new value is available on next render
+  1947→3. When updating based on previous state, use the callback form: setCount(prev => prev + 1)
+  1948→7. useEffect — Side Effects
+  1949→useEffect lets you perform side effects in functional components — API calls, subscriptions, timers, and
+  1950→more.
+  1951→import { useState, useEffect } from "react";
+  1952→function HunterProfile({ hunterId }) {
+  1953→const [hunter, setHunter] = useState(null);
+  1954→useEffect(() => {
+  1955→// Runs after every render
+  1956→fetch(`/api/hunters/${hunterId}`)
+  1957→.then(res => res.json())
+  1958→.then(data => setHunter(data));
+  1959→}, [hunterId]); // Only re-runs if hunterId changes
+  1960→if (!hunter) return <p>Loading...</p>;
+  1961→return <h1>{hunter.name}</h1>;
+  1962→}
+  1963→Dependency Array Behavior
+  1964→Not provided Runs after EVERY render
+  1965→Empty array [] Runs ONCE after first render
+  1966→[value1, value2] Runs when any dependency changes
+  1967→8. Handling Events & Conditional Rendering
+  1968→React: Summoning Your First Companion AI-Driven Full Stack Web Dev
+  1969→Page 6
+  1970→// Event handling
+  1971→function AttackButton() {
+  1972→const handleClick = () => {
+  1973→console.log("Attack!");
+  1974→};
+  1975→return <button onClick={handleClick}>Attack</button>;
+  1976→}
+  1977→// Conditional rendering
+  1978→function HunterStatus({ hunter }) {
+  1979→if (!hunter) return <p>No hunter selected</p>;
+  1980→return (
+  1981→<div>
+  1982→<h2>{hunter.name}</h2>
+  1983→{hunter.level >= 50 ? (
+  1984→<span className="elite">Elite Hunter</span>
+  1985→) : (
+  1986→<span className="rookie">Rookie Hunter</span>
+  1987→)}
+  1988→</div>
+  1989→);
+  1990→}
+  1991→9. Lists & Keys
+  1992→function ShadowArmy({ soldiers }) {
+  1993→return (
+  1994→<ul>
+  1995→{soldiers.map((soldier, index) => (
+  1996→<li key={soldier.id || index}>
+  1997→{soldier.name} — Level {soldier.level}
+  1998→</li>
+  1999→))}
+  2000→</ul>
+
+[showing lines 1-2000 of 7244; use offset=2001 with limit to continue reading]

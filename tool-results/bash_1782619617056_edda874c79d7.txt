@@ -1,0 +1,1001 @@
+https://en.wikipedia.org/wiki/SOLID
+3. Real Python OOP Guide
+https://realpython.com/python3-object-oriented-programming/
+4. MDN OOP Concepts
+https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Object-oriented_programming
+Data Structures &
+Algorithms: The Algorithm
+Arc 4: The Monarchs — Gate 20 of 46
+Rank: SS → SS+ · +300 XP · Skill: Problem Solving
+The Developer System · Solo Leveling Style · All Content Verified Against Official Docs
+Data Structures & Algorithms: The Algorithm AI-Driven Full Stack Web Dev
+Page 2
+Table of Contents
+1. The Algorithm — DSA Unveiled
+2. Why DSA Matters
+3. Big O Notation
+4. Arrays & Linked Lists
+5. Stacks & Queues
+6. Hash Tables
+7. Trees & Graphs
+8. Sorting & Searching
+9. Your Quest: Solve Coding Challenges
+ THE SYSTEM SAYS
+"Every battle has a strategy. Every problem has an algorithm. DSA is your battle strategy — it tells
+you which move to make and when. Master it, and no problem is too complex." — The System
+1. The Algorithm — DSA Unveiled
+ SYSTEM NOTIFICATION
+NEW QUEST AVAILABLE
+Quest: Master Data Structures & Algorithms
+Reward: +300 Developer XP
+Rank Required: SS
+Skill to Unlock: Problem Solving
+Proceed? (Y/N)
+2. Why DSA Matters
+Reason Description
+Performance Choose the right data structure for speed
+Interviews FAANG companies test DSA heavily
+Scalability Efficient algorithms handle more data
+Problem Solving Systematic approach to any problem
+3. Big O Notation
+Notation Name Example
+O(1) Constant Array index access
+O(log n) Logarithmic Binary search
+O(n) Linear Loop through array
+O(n log n) Linearithmic Merge sort
+O(n^2) Quadratic Nested loops
+Data Structures & Algorithms: The Algorithm AI-Driven Full Stack Web Dev
+Page 3
+Notation Name Example
+O(2^n) Exponential Recursive Fibonacci
+4. Arrays & Linked Lists
+# Array (Python list)
+arr = [1, 2, 3, 4, 5]
+arr.append(6) # O(1) amortized
+arr.pop() # O(1)
+arr[2] # O(1) access
+# Linked List
+class Node:
+def __init__(self, data):
+self.data = data
+self.next = None
+class LinkedList:
+def __init__(self):
+self.head = None
+def append(self, data):
+if not self.head:
+self.head = Node(data)
+return
+current = self.head
+while current.next:
+current = current.next
+current.next = Node(data)
+5. Hash Tables
+# Python dict (hash table)
+hunters = {}
+hunters["Jin-Woo"] = {"level": 99, "rank": "S"}
+hunters["Cha Hae-In"] = {"level": 85, "rank": "A"}
+# Lookup is O(1)
+print(hunters["Jin-Woo"]) # instant
+# Hash function concept
+def hash(key):
+return sum(ord(c) for c in key) % 10
+6. Trees & Graphs
+Binary■Search Tree Insert■O(log n) Search■O(log n) Delete■O(log n) Traverse■O(n)
+Data Structures & Algorithms: The Algorithm AI-Driven Full Stack Web Dev
+Page 4
+class TreeNode:
+def __init__(self, value):
+self.value = value
+self.left = None
+self.right = None
+def insert(root, value):
+if not root:
+return TreeNode(value)
+if value < root.value:
+root.left = insert(root.left, value)
+else:
+root.right = insert(root.right, value)
+return root
+7. Sorting & Searching
+Algorithm Time (Best) Time (Worst) Space
+Bubble Sort O(n) O(n^2) O(1)
+Merge Sort O(n log n) O(n log n) O(n)
+Quick Sort O(n log n) O(n^2) O(log n)
+Binary Search O(1) O(log n) O(1)
+8. Your Quest: Solve Coding Challenges
+ BOSS FIGHT
+BOSS FIGHT: Complete these challenges:
+1. Two Sum (LeetCode #1) — Hash table approach
+2. Valid Parentheses (Stack)
+3. Merge Two Sorted Lists
+4. Binary Search implementation
+5. BFS/DFS on a graph
+ SYSTEM NOTIFICATION
+QUEST COMPLETE: DSA Mastery
++300 Developer XP
+Skill Unlocked: Problem Solving
+Rank: SS → SS+
+New Title: "Algorithm Master"
+No problem is too complex.
+The next Gate awaits: Design Patterns.
+Data Structures & Algorithms: The Algorithm AI-Driven Full Stack Web Dev
+Page 5
+References & Official Sources
+1. LeetCode
+https://leetcode.com/
+2. GeeksforGeeks DSA
+https://www.geeksforgeeks.org/data-structures/
+3. Big O Cheat Sheet
+https://www.bigocheatsheet.com/
+4. Python Data Structures
+https://docs.python.org/3/tutorial/datastructures.html
+Design Patterns:
+The Blueprint
+Arc 4: The Monarchs — Gate 21 of 46
+Rank: SS → SSS · +250 XP · Skill: Pattern Recognit
+ion
+The Developer System · Solo Leveling Style · All Content Verified Against Official Docs
+Design Patterns: The Blueprint AI-Driven Full Stack Web Dev
+Page 2
+Table of Contents
+1. The Blueprint — Design Patterns Unveiled
+2. What are Design Patterns?
+3. Creational — Singleton, Factory, Builder
+4. Structural — Adapter, Decorator, Proxy
+5. Behavioral — Observer, Strategy, Command
+6. Anti-Patterns to Avoid
+7. Your Quest: Apply Patterns
+ THE SYSTEM SAYS
+"Every master has a blueprint. Design patterns are the proven blueprints of software architecture.
+They are not rules — they are weapons in your arsenal, ready to be deployed when the battle
+demands it." — The System
+1. The Blueprint — Design Patterns Unveiled
+ SYSTEM NOTIFICATION
+NEW QUEST AVAILABLE
+Quest: Master Design Patterns
+Reward: +250 Developer XP
+Rank Required: SS
+Skill to Unlock: Pattern Recognition
+Proceed? (Y/N)
+2. What are Design Patterns?
+Design patterns are reusable solutions to common software design problems. They were catalogued by
+the Gang of Four (GoF) in 1994.
+Category Purpose Patterns
+Creational How objects are created Singleton, Factory, Builder, Prototype
+Structural How objects are composed Adapter, Decorator, Proxy, Facade
+Behavioral How objects communicate Observer, Strategy, Command, Iterator
+3. Creational Patterns
+Singleton — One Instance Only
+Design Patterns: The Blueprint AI-Driven Full Stack Web Dev
+Page 3
+class Database:
+_instance = None
+def __new__(cls):
+if cls._instance is None:
+cls._instance = super().__new__(cls)
+return cls._instance
+db1 = Database()
+db2 = Database()
+print(db1 is db2) # True — same instance
+Factory — Create Without Specifying Class
+class Hunter:
+def attack(self): pass
+class Warrior(Hunter):
+def attack(self): return "Slash!"
+class Mage(Hunter):
+def attack(self): return "Fireball!"
+def create_hunter(type):
+if type == "warrior": return Warrior()
+if type == "mage": return Mage()
+raise ValueError(f"Unknown type: {type}")
+hunter = create_hunter("warrior")
+4. Structural Patterns
+Adapter — Compatible Interfaces
+class OldAPI:
+def old_request(self):
+return {"data": "old format"}
+class NewAPI:
+def new_request(self):
+return {"data": "new format"}
+class APIAdapter:
+def __init__(self, api):
+self.api = api
+def request(self):
+if isinstance(self.api, OldAPI):
+return self.api.old_request()
+return self.api.new_request()
+5. Behavioral Patterns
+Observer — Event System
+Design Patterns: The Blueprint AI-Driven Full Stack Web Dev
+Page 4
+class EventEmitter:
+def __init__(self):
+self.listeners = {}
+def on(self, event, callback):
+if event not in self.listeners:
+self.listeners[event] = []
+self.listeners[event].append(callback)
+def emit(self, event, *args):
+for callback in self.listeners.get(event, []):
+callback(*args)
+emitter = EventEmitter()
+emitter.on("level_up", lambda lvl: print(f"Level {lvl}!"))
+emitter.emit("level_up", 100)
+6. Anti-Patterns to Avoid
+Anti-Pattern Problem Solution
+God Object One class does everything Single Responsibility Principle
+Spaghetti Code Unstructured, tangled code Modular architecture
+Golden Hammer One tool for everything Choose the right tool
+Premature Optimization Optimize before needed Profile first, optimize later
+7. Your Quest: Apply Patterns
+ BOSS FIGHT
+BOSS FIGHT: Implement these patterns:
+1. Singleton for database connection
+2. Factory for creating different user types
+3. Observer for real-time notifications
+4. Strategy for different payment methods
+ SYSTEM NOTIFICATION
+QUEST COMPLETE: Design Patterns Mastery
++250 Developer XP
+Skill Unlocked: Pattern Recognition
+Rank: SS → SSS
+New Title: "Pattern Master"
+You now see patterns everywhere.
+The next Gate awaits: Functional Programming.
+Design Patterns: The Blueprint AI-Driven Full Stack Web Dev
+Page 5
+References & Official Sources
+1. Refactoring Guru — Design Patterns
+https://refactoring.guru/design-patterns
+2. Gang of Four Book
+https://www.amazon.com/Design-Patterns-Elements-Reusable-Object-Oriented/dp/0201633612
+3. JavaScript Patterns (Stoyan Stefanov)
+https://www.oreilly.com/library/view/javascript-patterns/9781449399115/
+Functional Programming:
+The Pure Path
+Arc 4: The Monarchs — Gate 22 of 46
+Rank: SS → SSS · +200 XP · Skill: Pure Thinking
+The Developer System · Solo Leveling Style · All Content Verified Against Official Docs
+Functional Programming: The Pure Path AI-Driven Full Stack Web Dev
+Page 2
+Table of Contents
+1. The Pure Path — FP Unveiled
+2. What is Functional Programming?
+3. Pure Functions & Immutability
+4. Higher-Order Functions
+5. Closures & Currying
+6. FP in JavaScript
+7. FP in Python
+8. When to Use FP vs OOP
+9. Your Quest: Functional Refactor
+ THE SYSTEM SAYS
+"The Monarchs have two paths: OOP, the path of objects and hierarchy. FP, the path of pure
+functions and data transformation. Both are valid. A true master walks both." — The System
+1. The Pure Path — FP Unveiled
+ SYSTEM NOTIFICATION
+NEW QUEST AVAILABLE
+Quest: Master Functional Programming
+Reward: +200 Developer XP
+Rank Required: SS
+Skill to Unlock: Pure Thinking
+Proceed? (Y/N)
+2. What is Functional Programming?
+Principle Description Benefit
+Pure Functions Same input = same output, no side effects Predictable, testable
+Immutability Data cannot be changed after creation Thread-safe, no bugs
+First-Class Functions Functions as values Composability
+Declarative Describe what, not how Readability
+3. Pure Functions & Immutability
+Functional Programming: The Pure Path AI-Driven Full Stack Web Dev
+Page 3
+// Pure function — always same output for same input
+const calculateDamage = (base, multiplier) => base * multiplier;
+// Impure function — depends on external state
+let level = 10;
+const getDamage = () => level * 5; // depends on level
+// Immutability
+const hunter = Object.freeze({
+name: "Jin-Woo",
+level: 99
+});
+// hunter.level = 100; // ERROR in strict mode
+// Create new instead of modifying
+const updatedHunter = { ...hunter, level: 100 };
+4. Higher-Order Functions
+// Function that takes a function
+const withLogging = (fn) => (...args) => {
+console.log(`Calling with ${args}`);
+return fn(...args);
+};
+const add = (a, b) => a + b;
+const loggedAdd = withLogging(add);
+loggedAdd(2, 3); // logs, then returns 5
+// Function that returns a function
+const multiply = (x) => (y) => x * y;
+const double = multiply(2);
+double(5); // 10
+5. Closures & Currying
+// Closure — function remembers its outer scope
+function createCounter() {
+let count = 0;
+return {
+increment: () => ++count,
+getCount: () => count
+};
+}
+const counter = createCounter();
+counter.increment();
+counter.increment();
+counter.getCount(); // 2
+// Currying — convert multi-arg to single-arg
+const curry = (fn) => {
+const arity = fn.length;
+return function curried(...args) {
+if (args.length >= arity) return fn(...args);
+return (...moreArgs) => curried(...args, ...moreArgs);
+};
+};
+6. FP in JavaScript
+Functional Programming: The Pure Path AI-Driven Full Stack Web Dev
+Page 4
+const hunters = [
+{ name: "Jin-Woo", level: 99 },
+{ name: "Cha Hae-In", level: 85 },
+{ name: "Baek Yoon-Ho", level: 80 }
+];
+// Chain operations
+const result = hunters
+.filter(h => h.level > 80)
+.map(h => h.name)
+.join(", ");
+// "Jin-Woo, Cha Hae-In"
+// Reduce
+const totalLevel = hunters
+.reduce((sum, h) => sum + h.level, 0); // 264
+7. When to Use FP vs OOP
+Use FP When Use OOP When
+Data transformation pipelines Complex stateful objects
+Concurrent/parallel processing UI components with lifecycle
+Testing is critical Domain modeling with inheritance
+Math-heavy computations Game entities with behaviors
+8. Your Quest: Functional Refactor
+ BOSS FIGHT
+BOSS FIGHT: Refactor an OOP codebase to FP:
+1. Convert methods to pure functions
+2. Replace mutation with immutable operations
+3. Use map/filter/reduce instead of loops
+4. Implement curried utility functions
+ SYSTEM NOTIFICATION
+QUEST COMPLETE: Functional Programming Mastery
++200 Developer XP
+Skill Unlocked: Pure Thinking
+Rank: SS → SSS
+New Title: "Pure Coder"
+Your functions are now pure.
+The next Gate awaits: System Design.
+Functional Programming: The Pure Path AI-Driven Full Stack Web Dev
+Page 5
+References & Official Sources
+1. MDN Functional Programming
+https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Functions
+2. Professor Frisby's Mostly Adequate Guide
+https://mostly-adequate.gitbook.io/mostly-adequate-guide
+3. Functional Programming in Python
+https://docs.python.org/3/howto/functional.html
+System Design:
+The Throne
+Arc 4: The Monarchs — Gate 23 of 46
+Rank: SSS → SSS+ · +300 XP · Skill: Systems Thinki
+ng
+The Developer System · Solo Leveling Style · All Content Verified Against Official Docs
+System Design: The Throne AI-Driven Full Stack Web Dev
+Page 2
+Table of Contents
+1. The Throne — System Design Unveiled
+2. What is System Design?
+3. Scalability — Vertical vs Horizontal
+4. Load Balancing
+5. Caching Strategies
+6. Database Design for Scale
+7. Microservices vs Monolith
+8. System Design Interview Framework
+9. Your Quest: Design a System
+ THE SYSTEM SAYS
+"A Monarch doesn't just fight — they command armies. System design is how you architect entire
+kingdoms. Every service, every database, every connection is a soldier in your army." — The System
+1. The Throne — System Design Unveiled
+ SYSTEM NOTIFICATION
+NEW QUEST AVAILABLE
+Quest: Master System Design
+Reward: +300 Developer XP
+Rank Required: SSS
+Skill to Unlock: Systems Thinking
+Proceed? (Y/N)
+2. What is System Design?
+System design is the process of defining the architecture, components, modules, and data flow of a
+system to satisfy requirements.
+Concept Description
+Scalability Handle growing load
+Reliability Continue working despite failures
+Availability Accessible when needed
+Efficiency Optimize resource usage
+Maintainability Easy to modify and extend
+3. Scalability
+Type Method Pros Cons
+Vertical Bigger server (more
+CPU/RAM)
+Simple Single point of failure
+System Design: The Throne AI-Driven Full Stack Web Dev
+Page 3
+Type Method Pros Cons
+Horizontal More servers Fault tolerant Complex, needs load balancer
+User■Request Load■Balancer Server■1/2/3 Database■Cluster Response
+4. Load Balancing
+Algorithm Description
+Round Robin Distribute requests sequentially
+Least Connections Send to server with fewest connections
+IP Hash Route based on client IP
+Weighted More traffic to powerful servers
+5. Caching Strategies
+Strategy Where Use Case
+Browser Cache Client browser Static assets
+CDN Cache Edge servers Global content
+Application Cache In-memory (Redis) Frequent queries
+Database Cache Query result cache Expensive queries
+6. Database Design for Scale
+# Sharding — split data across servers
+# Shard by user ID: user 1-1M on shard 1
+# Replication — copy data for read scaling
+# Primary (writes) + Multiple replicas (reads)
+# CQRS — Command Query Responsibility Segregation
+# Write model optimized for writes
+# Read model optimized for reads
+7. Microservices vs Monolith
+Aspect Monolith Microservices
+Deployment Single unit Independent services
+Scaling Scale entire app Scale individual services
+Complexity Simple initially Complex infrastructure
+Team Size Small teams Large teams
+Technology One stack Polyglot
+System Design: The Throne AI-Driven Full Stack Web Dev
+Page 4
+8. System Design Interview Framework
+Clarify■Requirements Estimate■Scale Design■High-Level Deep Dive■Components Discuss■Trade-offs
+9. Your Quest: Design a System
+ BOSS FIGHT
+BOSS FIGHT: Design these systems:
+1. URL shortener (like bit.ly)
+2. Chat application (like WhatsApp)
+3. Feed system (like Twitter)
+4. Video streaming (like YouTube)
+ SYSTEM NOTIFICATION
+QUEST COMPLETE: System Design Mastery
++300 Developer XP
+Skill Unlocked: Systems Thinking
+Rank: SSS → SSS+
+New Title: "Kingdom Architect"
+You now design entire kingdoms.
+The next Gate awaits: Technical Writing.
+System Design: The Throne AI-Driven Full Stack Web Dev
+Page 5
+References & Official Sources
+1. System Design Primer (GitHub)
+https://github.com/donnemartin/system-design-primer
+2. Designing Data-Intensive Applications
+https://dataintensive.net/
+3. High Scalability
+http://highscalability.com/
+4. ByteByteGo System Design
+https://bytebytego.com/
+Technical Writing:
+The Chronicle
+Arc 4: The Monarchs — Gate 24 of 46
+Rank: SSS → SSS+ · +150 XP · Skill: Knowledge Shar
+ing
+The Developer System · Solo Leveling Style · All Content Verified Against Official Docs
+Technical Writing: The Chronicle AI-Driven Full Stack Web Dev
+Page 2
+Table of Contents
+1. The Chronicle — Technical Writing Unveiled
+2. Why Technical Writing Matters
+3. Writing Style & Structure
+4. Documentation Types
+5. API Documentation
+6. README Best Practices
+7. Blog Writing for Developers
+8. Your Quest: Write Technical Content
+ THE SYSTEM SAYS
+"Power without documentation is power forgotten. Technical writing ensures your knowledge
+survives — it teaches, it guides, it endures. A true Monarch documents their kingdom." — The
+System
+1. The Chronicle — Technical Writing Unveiled
+ SYSTEM NOTIFICATION
+NEW QUEST AVAILABLE
+Quest: Master Technical Writing
+Reward: +150 Developer XP
+Rank Required: SSS
+Skill to Unlock: Knowledge Sharing
+Proceed? (Y/N)
+2. Why Technical Writing Matters
+Benefit Description
+Career Growth Writing skills differentiate you
+Knowledge Sharing Teach your team and community
+Open Source Good docs = more contributors
+Interviews Explaining concepts clearly is key
+Legacy Your knowledge outlives the code
+3. Writing Style & Structure
+Technical Writing: The Chronicle AI-Driven Full Stack Web Dev
+Page 3
+ BOSS FIGHT
+BOSS FIGHT: Technical Writing Rules:
+1. Know your audience (beginner, intermediate, expert)
+2. Use active voice, not passive
+3. One idea per paragraph
+4. Use headings and bullet points
+5. Include code examples
+6. Test all code examples before publishing
+7. Use consistent terminology
+4. Documentation Types
+Type Purpose Audience
+Tutorials Step-by-step learning Beginners
+How-To Guides Solve specific problems Intermediate
+Reference Complete API documentation All levels
+Conceptual Explain architecture/theory Intermediate+
+5. API Documentation
+## createHunter
+Creates a new hunter in the system.
+### Request
+```http
+POST /api/v1/hunters
+Content-Type: application/json
+{
+"name": "Sung Jin-Woo",
+"level": 99,
+"rank": "S"
+}
+```
+### Response
+```json
+{
+"id": 1,
+"name": "Sung Jin-Woo",
+"createdAt": "2024-01-15T10:30:00Z"
+}
+```
+6. README Best Practices
+Technical Writing: The Chronicle AI-Driven Full Stack Web Dev
+Page 4
+# Project Name
+> One-line description
+## Features
+- Feature 1
+- Feature 2
+## Quick Start
+```bash
+git clone repo
+cd project
+npm install
+npm run dev
+```
+## API Reference
+Link to full docs
+## Contributing
+Guidelines
+## License
+MIT
+7. Your Quest: Write Technical Content
+ BOSS FIGHT
+BOSS FIGHT: Write technical content:
+1. Write a comprehensive README for a project
+2. Write a tutorial for a concept you learned
+3. Document an API endpoint with examples
+4. Write a blog post explaining a technical concept
+ SYSTEM NOTIFICATION
+QUEST COMPLETE: Technical Writing Mastery
++150 Developer XP
+Skill Unlocked: Knowledge Sharing
+Rank: SSS → SSS+
+New Title: "Chronicler"
+Your knowledge now endures.
+The next Arc awaits: Jujutsu Corps.
+Technical Writing: The Chronicle AI-Driven Full Stack Web Dev
+Page 5
+References & Official Sources
+1. Google Technical Writing Course
+https://developers.google.com/tech-writing
+2. Write the Docs Community
+https://www.writethedocs.org/
+3. Diataxis Framework
+https://diataxis.fr/
+4. Markdown Guide
+https://www.markdownguide.org/
+Testing:
+Quality Assurance
+Arc 5: Jujutsu Corps — Gate 25 of 46
+Rank: SSS+ → SSS+ · +250 XP · Skill: Quality Assur
+ance
+The Developer System · Solo Leveling Style · All Content Verified Against Official Docs
+Testing: Quality Assurance AI-Driven Full Stack Web Dev
+Page 2
+Table of Contents
+1. The Jujutsu Corps — Testing Unveiled
+2. Why Testing Matters
+3. Testing Pyramid
+4. Unit Testing with Jest/Vitest
+5. Integration Testing
+6. End-to-End Testing with Playwright
+7. Test-Driven Development (TDD)
+8. Mocking & Stubbing
+9. Your Quest: Test Coverage
+ THE SYSTEM SAYS
+"The Jujutsu Corps fights curses before they manifest. Testing catches bugs before they reach
+production. Every test is a barrier between chaos and order." — The System
+1. The Jujutsu Corps — Testing Unveiled
+ SYSTEM NOTIFICATION
+NEW QUEST AVAILABLE
+Quest: Master Software Testing
+Reward: +250 Developer XP
+Rank Required: SSS+
+Skill to Unlock: Quality Assurance
+Proceed? (Y/N)
+2. Why Testing Matters
+Benefit Description
+Catch Bugs Early Fix bugs before they reach production
+Refactoring Safety Change code confidently
+Documentation Tests show how code should behave
+Regression Prevention Ensure new changes don't break old features
+Code Quality Forces better design decisions
+3. Testing Pyramid
+E2E Tests■(Few) Integration■Tests (Some) Unit Tests■(Many)
+Testing: Quality Assurance AI-Driven Full Stack Web Dev
+Page 3
+Level Speed Cost Coverage
+Unit Fast Low Individual functions
+Integration Medium Medium Multiple components
+E2E Slow High Full user workflows
+4. Unit Testing with Jest/Vitest
+// hunter.test.js
+import { describe, it, expect } from "vitest";
+import { calculateDamage, getRank } from "./hunter";
+describe("calculateDamage", () => {
+it("should multiply base by multiplier", () => {
+expect(calculateDamage(10, 2)).toBe(20);
+});
+it("should handle zero multiplier", () => {
+expect(calculateDamage(10, 0)).toBe(0);
+});
+});
+describe("getRank", () => {
+it("should return S for level >= 90", () => {
+expect(getRank(95)).toBe("S");
+});
+it("should return A for level >= 70", () => {
+expect(getRank(75)).toBe("A");
+});
+});
+5. Integration Testing
+// Testing API endpoint with database
+import { describe, it, expect, beforeAll, afterAll } from "vitest";
+import { app } from "./server";
+import { db } from "./database";
+beforeAll(async () => {
+await db.connect();
+await db.seed();
+});
+afterAll(async () => {
+await db.cleanup();
+});
+describe("GET /api/hunters", () => {
+it("should return list of hunters", async () => {
+const res = await fetch("http://localhost:3000/api/hunters");
+const data = await res.json();
+expect(res.status).toBe(200);
+expect(data).toBeInstanceOf(Array);
+});
+});
+6. End-to-End Testing with Playwright
+Testing: Quality Assurance AI-Driven Full Stack Web Dev
+Page 4
+// e2e/hunter.spec.ts
+import { test, expect } from "@playwright/test";
+test("user can view hunter list", async ({ page }) => {
+await page.goto("http://localhost:3000/hunters");
+await expect(page.locator("h1")).toContainText("Hunters");
+await expect(page.locator(".hunter-card")).toHaveCount(5);
+});
+test("user can add new hunter", async ({ page }) => {
+await page.goto("http://localhost:3000/hunters/new");
+await page.fill("#name", "Test Hunter");
+await page.click("button[type=submit]");
+await expect(page.locator(".success")).toBeVisible();
+});
+7. Test-Driven Development (TDD)
+Write■Failing Test Write■Minimum Code Refactor■Code Repeat
+8. Mocking & Stubbing
+import { vi, describe, it, expect } from "vitest";
+import { getHunterFromAPI } from "./hunter";
+// Mock fetch
+vi.mock("node-fetch");
+it("should return hunter data", async () => {
+fetch.mockResolvedValue({
+json: () => Promise.resolve({ name: "Jin-Woo", level: 99 })
+});
+const hunter = await getHunterFromAPI(1);
+expect(hunter.name).toBe("Jin-Woo");
+});
+9. Your Quest: Test Coverage
+ BOSS FIGHT
+BOSS FIGHT: Achieve 80% test coverage:
+1. Write unit tests for all utility functions
+2. Write integration tests for API endpoints
+3. Write E2E tests for critical user flows
+4. Set up test coverage reporting
+Testing: Quality Assurance AI-Driven Full Stack Web Dev
+Page 5
+ SYSTEM NOTIFICATION
+QUEST COMPLETE: Testing Mastery
++250 Developer XP
+Skill Unlocked: Quality Assurance
+Rank: SSS+ → SSS+
+New Title: "Curse Warden"
+Bugs fear you now.
+The next Gate awaits: CI/CD.
+Testing: Quality Assurance AI-Driven Full Stack Web Dev
+Page 6
+References & Official Sources
+1. Vitest Documentation
+https://vitest.dev/
+2. Jest Documentation
+https://jestjs.io/
+3. Playwright Documentation
+https://playwright.dev/
+4. Testing Library
+https://testing-library.com/
+CI/CD: Automated
+Deployment Pipeline
+Arc 5: Jujutsu Corps — Gate 26 of 46
+Rank: SSS+ → SSS+ · +250 XP · Skill: Automated Dep
+loyment
+The Developer System · Solo Leveling Style · All Content Verified Against Official Docs
+CI/CD: Automated Deployment Pipeline AI-Driven Full Stack Web Dev
+Page 2
+Table of Contents
+1. The Pipeline — CI/CD Unveiled
+2. What is CI/CD?
+3. GitHub Actions
+4. Build & Test Pipelines
+5. Deployment Pipelines
+6. Environment Management
+7. Secrets & Security
+8. Your Quest: Build a Pipeline
+ THE SYSTEM SAYS
+"CI/CD is the Jujutsu Corps' automated defense system. Every push triggers a series of automated
+checks — build, test, deploy. No human error, no manual steps, no excuses." — The System
+1. The Pipeline — CI/CD Unveiled
+ SYSTEM NOTIFICATION
+NEW QUEST AVAILABLE
+Quest: Master CI/CD Pipelines
+Reward: +250 Developer XP
+Rank Required: SSS+
+Skill to Unlock: Automated Deployment
+Proceed? (Y/N)
+2. What is CI/CD?
+Term Meaning When
+CI (Continuous Integration) Automatically build and test on every push Every commit
+CD (Continuous Delivery Automatically prepare for deployment After tests pass
+CD (Continuous Deployment) Automatically deploy to production After delivery
+Git■Push Build &■Lint Run■Tests Deploy to■Staging Deploy to■Production
+3. GitHub Actions
+CI/CD: Automated Deployment Pipeline AI-Driven Full Stack Web Dev
+Page 3
+# .github/workflows/ci.yml
+name: CI Pipeline
+on: [push, pull_request]
+jobs:
+test:
+runs-on: ubuntu-latest
+steps:
+- uses: actions/checkout@v4
+- uses: actions/setup-node@v4
+with:
+node-version: 20
+cache: npm
+- run: npm ci
+- run: npm run lint
+- run: npm test
+- run: npm run build
+4. Deployment Pipeline
+# .github/workflows/deploy.yml
+name: Deploy
+on:
+push:
+branches: ain]
+jobs:
+deploy:
+runs-on: ubuntu-latest
+needs: test # only deploy if tests pass
+steps:
+- uses: actions/checkout@v4
+- run: npm ci
+- run: npm run build
+- uses: amondnet/vercel-action@v25
+with:
+vercel-token: ${{ secrets.VERCEL_TOKEN }}
+vercel-org-id: ${{ secrets.VERCEL_ORG_ID }}
+vercel-project-id: ${{ secrets.VERCEL_PROJECT_ID }}
+vercel-args: "--prod"
+5. Secrets & Security
+ SYSTEM NOTIFICATION
+SECURITY RULES
+1. NEVER hardcode secrets in workflow files
+2. Use GitHub Secrets for sensitive data
+3. Use environment-level secrets for production
+4. Audit secrets regularly
+5. Use OIDC for cloud provider authentication
+6. Your Quest: Build a Pipeline
+CI/CD: Automated Deployment Pipeline AI-Driven Full Stack Web Dev
+Page 4
+ BOSS FIGHT
+BOSS FIGHT: Create a complete CI/CD pipeline:
+1. GitHub Actions workflow for testing
+2. Linting and type checking steps
+3. Automated deployment to Vercel/Railway
+4. Environment-specific deployments
+5. Rollback strategy
+ SYSTEM NOTIFICATION
+QUEST COMPLETE: CI/CD Mastery
++250 Developer XP
+Skill Unlocked: Automated Deployment
+Rank: SSS+ → SSS+
+New Title: "Pipeline Master"
+Your deployments are now automated.
+The next Gate awaits: Kubernetes.
+CI/CD: Automated Deployment Pipeline AI-Driven Full Stack Web Dev
+Page 5
+References & Official Sources
+1. GitHub Actions Documentation
+https://docs.github.com/en/actions
+2. GitHub Actions Marketplace
+https://github.com/marketplace?type=actions
+3. Vercel GitHub Integration
+https://vercel.com/docs/concepts/projects/git-integration
+Kubernetes:
+Container Orchestration
+Arc 5: Jujutsu Corps — Gate 27 of 46
+Rank: SSS+ → SSS+ · +300 XP · Skill: Container Orc
+hestration
+The Developer System · Solo Leveling Style · All Content Verified Against Official Docs
+Kubernetes: Container Orchestration AI-Driven Full Stack Web Dev
+Page 2
+Table of Contents
+1. The Domain Expansion — K8s Unveiled
+2. What is Kubernetes?
+3. Core Concepts — Pods, Services, Deployments
+4. YAML Configuration
+5. Scaling & Self-Healing
+6. Ingress & Load Balancing
+7. Helm Charts
+8. Managed Kubernetes (EKS, GKE, AKS)
+9. Your Quest: Deploy to K8s
+ THE SYSTEM SAYS
+"Docker gives you containers. Kubernetes gives you an army of containers that self-heal, scale, and
+communicate. It is the Domain Expansion of deployment." — The Developer System
+1. The Domain Expansion — K8s Unveiled
+ SYSTEM NOTIFICATION
+NEW QUEST AVAILABLE
+Quest: Master Kubernetes
+Reward: +300 Developer XP
+Rank Required: SSS+
+Skill to Unlock: Container Orchestration
+Proceed? (Y/N)
+2. What is Kubernetes?
+Kubernetes (K8s) is an open-source container orchestration platform originally developed by Google. It
+automates deployment, scaling, and management of containerized applications.
+Feature Description
+Self-Healing Restarts failed containers
+Auto-Scaling Scales based on CPU/memory usage
+Service Discovery Containers find each other via DNS
+Rolling Updates Zero-downtime deployments
+Secret Management Securely store credentials
+3. Core Concepts
+Kubernetes: Container Orchestration AI-Driven Full Stack Web Dev
+Page 3
+Cluster Nodes Pods Containers Services
+Concept Description
+Cluster Set of machines (nodes)
+Node A single machine (physical or virtual)
+Pod Smallest deployable unit (1+ containers)
+Service Stable network endpoint for pods
+Deployment Manages replica sets and updates
+Namespace Virtual cluster within a cluster
+4. YAML Configuration
+# deployment.yaml
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+name: hunter-api
+spec:
+replicas: 3
+selector:
+matchLabels:
+app: hunter-api
+template:
+metadata:
+labels:
+app: hunter-api
+spec:
+containers:
+- name: api
+image: myregistry/hunter-api:latest
+ports:
+- containerPort: 3000
+resources:
+limits:
+memory: "256Mi"
+cpu: "500m"
+5. Scaling & Self-Healing
+# Manual scaling
+kubectl scale deployment hunter-api --replicas=5
+# Auto-scaling (HPA)
+kubectl autoscale deployment hunter-api --min=2 --max=10 --cpu-percent=70
+# Check status
+kubectl get pods
+kubectl describe pod <pod-name>
+kubectl logs <pod-name>
+Kubernetes: Container Orchestration AI-Driven Full Stack Web Dev
+Page 4
+6. Managed Kubernetes
+Provider Service Free Tier
+AWS EKS 12 months free
+Google Cloud GKE Always free (2 nodes)
+Azure AKS Always free (control plane)
+DigitalOcean DOKS Paid (starting $12/mo)
+7. Your Quest: Deploy to K8s
+ BOSS FIGHT
+BOSS FIGHT: Deploy to Kubernetes:
+1. Create deployment.yaml for your app
+2. Create service.yaml for networking
+3. Set up horizontal pod autoscaler
+4. Deploy to a managed K8s cluster
+5. Monitor pod health
+ SYSTEM NOTIFICATION
+QUEST COMPLETE: Kubernetes Mastery
++300 Developer XP
+Skill Unlocked: Container Orchestration
+Rank: SSS+ → SSS+
+New Title: "Domain Expansion"
+Your containers now move as one.
+The next Gate awaits: Terraform.
+Kubernetes: Container Orchestration AI-Driven Full Stack Web Dev
+Page 5
+References & Official Sources
+1. Kubernetes Official Documentation
+https://kubernetes.io/docs/
+2. Kubernetes Tutorials
+https://kubernetes.io/docs/tutorials/
+3. kubectl Reference
+https://kubernetes.io/docs/reference/kubectl/
+4. Helm Documentation
+https://helm.sh/docs/
+Terraform: Infrastructure
+as Code
+Arc 5: Jujutsu Corps — Gate 28 of 46
+Rank: SSS+ → SSS+ · +250 XP · Skill: Infrastructur
+e Automation
+The Developer System · Solo Leveling Style · All Content Verified Against Official Docs
+Terraform: Infrastructure as Code AI-Driven Full Stack Web Dev
+Page 2
+Table of Contents
+1. The Binding Vow — Terraform Unveiled
+2. What is Infrastructure as Code?
+3. Terraform Basics — Providers & Resources
+4. State Management
+5. Variables & Outputs
+6. Modules — Reusable Infrastructure
+7. Terraform Cloud
+8. Your Quest: Provision Infrastructure
+ THE SYSTEM SAYS
+"Terraform is the Binding Vow of infrastructure. You declare what you want, and Terraform makes it
+reality. Servers, databases, networks — all defined in code, all reproducible." — The Developer
+System

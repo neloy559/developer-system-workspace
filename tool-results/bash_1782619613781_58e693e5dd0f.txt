@@ -1,0 +1,1001 @@
+cp file.txt backup.txt
+cp -r dir/ backup/ # recursive copy
+mv file.txt newname.txt # rename
+mv file.txt /other/path/ # move
+# Delete
+rm file.txt # delete file
+rm -rf directory/ # delete directory
+# View content
+cat file.txt # full file
+head -n 20 file.txt # first 20 lines
+tail -n 20 file.txt # last 20 lines
+less file.txt # paginated view
+5. Permissions & Ownership
+# View permissions
+ls -la
+# -rw-r--r-- 1 user group 1024 Jan 1 file.txt
+# |rwx|rwx|rwx|
+# user group other
+# Change permissions
+chmod 755 script.sh # rwxr-xr-x
+chmod +x script.sh # add execute
+chmod -R 644 ./uploads # recursive
+# Change ownership
+chown user:group file.txt
+chown -R www-data:www-data /var/www
+Permission Value Meaning
+r (read) 4 View file contents
+w (write) 2 Modify file
+x (execute) 1 Run as program
+Linux Fundamentals: The Slayer's Foundation AI-Driven Full Stack Web Dev
+Page 4
+6. Process Management
+# List processes
+ps aux # all processes
+ps aux | grep node # find specific
+# Monitor in real-time
+top
+htop # better version
+# Kill processes
+kill PID # graceful
+kill -9 PID # force kill
+pkill node # kill by name
+# Background processes
+npm start & # run in background
+jobs # list background jobs
+fg %1 # bring to foreground
+7. Package Management
+# Ubuntu/Debian (apt)
+sudo apt update
+sudo apt install nginx
+sudo apt remove nginx
+# CentOS/RHEL (dnf)
+sudo dnf install nginx
+# Alpine (apk)
+apk add nodejs npm
+# Node.js packages (npm)
+npm install express
+npm install -g typescript
+8. Environment Variables & Shell Config
+# View environment variables
+env
+echo $PATH
+# Set temporary variable
+export NODE_ENV=production
+# Set permanent (add to ~/.bashrc or ~/.zshrc)
+echo 'export NODE_ENV=production' >> ~/.bashrc
+source ~/.bashrc
+# Use in scripts
+echo "Running in $NODE_ENV mode"
+9. Your Quest: Master the Terminal
+Linux Fundamentals: The Slayer's Foundation AI-Driven Full Stack Web Dev
+Page 5
+ BOSS FIGHT
+BOSS FIGHT: Complete these terminal challenges:
+1. Navigate to /var/log and find the largest log file
+2. Create a directory structure: project/src/components
+3. Set up a .env file with proper permissions (600)
+4. Find all .js files modified today
+5. Run a Node.js server in the background
+ SYSTEM NOTIFICATION
+QUEST COMPLETE: Linux Fundamentals
++150 Developer XP
+Skill Unlocked: Terminal Mastery
+Rank: A → A+
+New Title: "Terminal Warrior"
+The command line is now your weapon.
+The next Gate awaits: Networking.
+Linux Fundamentals: The Slayer's Foundation AI-Driven Full Stack Web Dev
+Page 6
+References & Official Sources
+1. Linux Tutorial for Beginners
+https://linuxjourney.com/
+2. Ubuntu Documentation
+https://help.ubuntu.com/
+3. The Linux Command Line (Free Book)
+https://linuxcommand.org/tlcl.php
+4. Linux Man Pages
+https://man7.org/linux/man-pages/
+Networking: The
+Hidden Web
+Arc 3: Demon Slayer Corps — Gate 13 of 46
+Rank: A → S · +200 XP · Skill: Network Awareness
+The Developer System · Solo Leveling Style · All Content Verified Against Official Docs
+Networking: The Hidden Web AI-Driven Full Stack Web Dev
+Page 2
+Table of Contents
+1. The Hidden Web — Networking Unveiled
+2. How the Internet Works
+3. TCP/IP — The Communication Protocol
+4. HTTP/HTTPS — The Web Protocol
+5. Ports & Sockets
+6. Firewalls & Proxies
+7. SSH — Secure Shell
+8. Networking Commands
+9. Your Quest: Network Diagnostics
+ THE SYSTEM SAYS
+"Every slayer is connected to every other slayer through an invisible web. Networking is that web —
+the hidden infrastructure that connects every device on Earth." — The System
+1. The Hidden Web — Networking Unveiled
+ SYSTEM NOTIFICATION
+NEW QUEST AVAILABLE
+Quest: Master Computer Networking
+Reward: +200 Developer XP
+Rank Required: A
+Skill to Unlock: Network Awareness
+Proceed? (Y/N)
+2. How the Internet Works
+Your■Browser DNS■Lookup TCP/IP■Connection HTTP■Request Server■Response
+When you type a URL, your browser performs a DNS lookup to find the server's IP address, establishes a
+TCP connection, sends an HTTP request, and receives a response.
+3. TCP/IP — The Communication Protocol
+Layer Protocol Function
+Application HTTP, HTTPS, DNS, SMTP User-facing protocols
+Transport TCP, UDP Reliable vs fast delivery
+Internet IP, ICMP Addressing and routing
+Networking: The Hidden Web AI-Driven Full Stack Web Dev
+Page 3
+Layer Protocol Function
+Link Ethernet, Wi-Fi Physical transmission
+TCP UDP
+Reliable delivery Fast but unreliable
+Ordered packets No ordering guarantee
+Connection-oriented Connectionless
+Web, email, file transfer Gaming, video streaming, DNS
+4. HTTP/HTTPS — The Web Protocol
+# HTTP Request
+GET /api/hunters HTTP/1.1
+Host: api.example.com
+Authorization: Bearer token123
+Accept: application/json
+# HTTP Response
+HTTP/1.1 200 OK
+Content-Type: application/json
+Cache-Control: max-age=3600
+{"hunters": [{"name": "Jin-Woo"}]}
+ SYSTEM NOTIFICATION
+HTTPS
+HTTP + TLS encryption = HTTPS
+All data between client and server is encrypted.
+Let's Encrypt provides free SSL certificates.
+Every modern website MUST use HTTPS.
+5. Ports & Sockets
+Port Service Protocol
+80 HTTP TCP
+443 HTTPS TCP
+22 SSH TCP
+3000 Node.js (dev) TCP
+5432 PostgreSQL TCP
+6379 Redis TCP
+27017 MongoDB TCP
+6. SSH — Secure Shell
+Networking: The Hidden Web AI-Driven Full Stack Web Dev
+Page 4
+# Connect to remote server
+ssh user@192.168.1.100
+# Connect with key file
+ssh -i ~/.ssh/mykey.pem user@server.com
+# Copy files with SCP
+scp file.txt user@server:/home/user/
+scp -r folder/ user@server:/home/user/
+# SSH config file (~/.ssh/config)
+Host myserver
+HostName 192.168.1.100
+User deploy
+IdentityFile ~/.ssh/deploy_key
+7. Networking Commands
+# DNS lookup
+nslookup google.com
+dig google.com
+# Ping (test connectivity)
+ping google.com
+# Traceroute (path to destination)
+traceroute google.com
+# Port scanning
+netstat -tlnp # listening ports
+ss -tlnp # modern version
+# Download
+curl https://api.example.com/data
+wget https://example.com/file.zip
+8. Your Quest: Network Diagnostics
+ BOSS FIGHT
+BOSS FIGHT: Complete these networking challenges:
+1. Use nslookup to find the IP of github.com
+2. Use curl to test an API endpoint
+3. Set up SSH key-based authentication
+4. Use netstat to find what's running on port 3000
+5. Use traceroute to map the path to a server
+ SYSTEM NOTIFICATION
+QUEST COMPLETE: Networking Mastery
++200 Developer XP
+Skill Unlocked: Network Awareness
+Rank: A → S
+New Title: "Web Weaver"
+The invisible web is now visible.
+The next Gate awaits: DNS & CDN.
+Networking: The Hidden Web AI-Driven Full Stack Web Dev
+Page 5
+References & Official Sources
+1. MDN Web Docs — Networking
+https://developer.mozilla.org/en-US/docs/Web
+2. Cloudflare Learning Center
+https://www.cloudflare.com/learning/
+3. How Internet Works (Google)
+https://howtheinterwebs.works/
+4. SSH Documentation
+https://www.ssh.com/academy/ssh
+DNS & CDN:
+The Name Servers
+Arc 3: Demon Slayer Corps — Gate 14 of 46
+Rank: S → S+ · +150 XP · Skill: Global Distributio
+n
+The Developer System · Solo Leveling Style · All Content Verified Against Official Docs
+DNS & CDN: The Name Servers AI-Driven Full Stack Web Dev
+Page 2
+Table of Contents
+1. The Name Servers — DNS & CDN Unveiled
+2. What is DNS?
+3. DNS Record Types
+4. How DNS Resolution Works
+5. CDN — Content Delivery Network
+6. Cloudflare CDN Deep Dive
+7. DNS Providers & Domain Setup
+8. Performance Optimization
+9. Your Quest: Configure DNS & CDN
+ THE SYSTEM SAYS
+"DNS is the phonebook of the internet — it translates human-readable names into machine-readable
+addresses. CDN is the teleportation network — it brings content closer to every user." — The System
+1. The Name Servers — DNS & CDN Unveiled
+ SYSTEM NOTIFICATION
+NEW QUEST AVAILABLE
+Quest: Master DNS & Content Delivery
+Reward: +150 Developer XP
+Rank Required: S
+Skill to Unlock: Global Distribution
+Proceed? (Y/N)
+2. What is DNS?
+The Domain Name System (DNS) translates domain names (google.com) into IP addresses
+(142.250.80.46) that computers use to communicate.
+User types■example.com Recursive■Resolver Root■Server TLD■Server (.com) Authoritative■Server
+3. DNS Record Types
+Record Purpose Example
+A Maps domain to IPv4 example.com → 93.184.216.34
+AAAA Maps domain to IPv6 example.com → 2606:2800:...
+CNAME Alias to another domain www.example.com → example.com
+DNS & CDN: The Name Servers AI-Driven Full Stack Web Dev
+Page 3
+Record Purpose Example
+MX Mail server example.com → mail.example.com
+TXT Text data (SPF, DKIM) Verification strings
+NS Nameserver for domain example.com → ns1.cloudflare.com
+4. CDN — Content Delivery Network
+A CDN caches your content on servers worldwide. When a user in Tokyo requests your site served from
+New York, the CDN delivers from a Tokyo edge server instead.
+Benefit Description
+Speed Content served from nearest edge server
+Bandwidth Reduced origin server load
+DDoS Protection Attacks absorbed by CDN network
+SSL/TLS Free certificates from Cloudflare
+Uptime Automatic failover between edge servers
+5. Cloudflare CDN Deep Dive
+# Cloudflare DNS setup
+1. Add domain to Cloudflare
+2. Update nameservers at registrar:
+- ns1.cloudflare.com
+- ns2.cloudflare.com
+3. Configure DNS records in Cloudflare dashboard
+4. Enable proxy (orange cloud) for HTTP traffic
+# Cloudflare Page Rules
+Cache everything: *example.com/assets/*
+Always HTTPS: *example.com/*
+Security Level: Medium for /admin/*
+6. Your Quest: Configure DNS & CDN
+ BOSS FIGHT
+BOSS FIGHT: Setup challenge:
+1. Purchase a domain from a registrar
+2. Connect it to Cloudflare (free plan)
+3. Configure A record pointing to your server
+4. Set up CNAME for www subdomain
+5. Enable Cloudflare proxy and observe speed improvement
+DNS & CDN: The Name Servers AI-Driven Full Stack Web Dev
+Page 4
+ SYSTEM NOTIFICATION
+QUEST COMPLETE: DNS & CDN Mastery
++150 Developer XP
+Skill Unlocked: Global Distribution
+Rank: S → S+
+New Title: "Name Commander"
+Your content now reaches the world.
+The next Gate awaits: Hosting & Deployment.
+DNS & CDN: The Name Servers AI-Driven Full Stack Web Dev
+Page 5
+References & Official Sources
+1. Cloudflare DNS Learning Center
+https://www.cloudflare.com/learning/dns/what-is-dns/
+2. How DNS Works (Cloudflare)
+https://www.cloudflare.com/dns/
+3. MDN DNS Overview
+https://developer.mozilla.org/en-US/docs/Glossary/DNS
+4. DNSimple Learning Center
+https://www.dnsimple.com/
+Hosting &
+Deployment: The Battlefield
+Arc 3: Demon Slayer Corps — Gate 15 of 46
+Rank: S → S+ · +200 XP · Skill: Deployment Mastery
+The Developer System · Solo Leveling Style · All Content Verified Against Official Docs
+Hosting & Deployment: The Battlefield AI-Driven Full Stack Web Dev
+Page 2
+Table of Contents
+1. The Battlefield — Hosting Unveiled
+2. Types of Hosting
+3. Vercel — Frontend Deployment
+4. Railway / Render — Backend Deployment
+5. VPS — DigitalOcean, Linode
+6. AWS for Developers
+7. Environment Variables & Secrets
+8. Domain Setup & SSL
+9. Your Quest: Deploy a Full-Stack App
+ THE SYSTEM SAYS
+"Code that stays on your laptop is just practice. Deployment is where your application meets the real
+world. Every deployment is a battle — prepare accordingly." — The Developer System
+1. The Battlefield — Hosting Unveiled
+ SYSTEM NOTIFICATION
+NEW QUEST AVAILABLE
+Quest: Master Deployment & Hosting
+Reward: +200 Developer XP
+Rank Required: S
+Skill to Unlock: Deployment Mastery
+Proceed? (Y/N)
+2. Types of Hosting
+Type Best For Examples
+Static Hosting React, Next.js (SSG) Vercel, Netlify, GitHub Pages
+Platform as Service Full-stack apps Railway, Render, Heroku
+Virtual Private Server Full control DigitalOcean, Linode, AWS EC2
+Serverless APIs, microservices AWS Lambda, Vercel Functions
+Managed Database Data persistence Supabase, PlanetScale, Neon
+3. Vercel — Frontend Deployment
+Hosting & Deployment: The Battlefield AI-Driven Full Stack Web Dev
+Page 3
+# Install Vercel CLI
+npm i -g vercel
+# Deploy
+vercel # preview deployment
+vercel --prod # production deployment
+# Environment variables
+vercel env add DATABASE_URL
+# Automatic deployments
+# Connect GitHub repo to Vercel dashboard
+# Every push to main = production deploy
+# Every PR = preview deploy
+4. Railway / Render — Backend Deployment
+# Railway
+# 1. Connect GitHub repo at railway.app
+# 2. Add PostgreSQL database
+# 3. Set environment variables
+# 4. Deploy automatically
+# Render
+# 1. Connect GitHub repo at render.com
+# 2. Choose "Web Service"
+# 3. Set build command: npm install
+# 4. Set start command: node server.js
+# 5. Add environment variables
+5. VPS — DigitalOcean, Linode
+# SSH into your server
+ssh root@your-server-ip
+# Install Node.js
+curl -fsSL https://deb.nodesource.com/setup_20.x | sudo -E bash -
+sudo apt-get install -y nodejs
+# Install PM2 (process manager)
+sudo npm install -g pm2
+pm2 start server.js --name "hunter-api"
+pm2 startup # auto-start on boot
+pm2 save
+# Install Nginx (reverse proxy)
+sudo apt install nginx
+# Configure /etc/nginx/sites-available/default
+6. Environment Variables & Secrets
+ SYSTEM NOTIFICATION
+SECURITY RULE
+NEVER commit .env files to Git.
+NEVER expose API keys in client-side code.
+Use platform environment variable settings (Vercel, Railway).
+Use .env.example to document required variables.
+Hosting & Deployment: The Battlefield AI-Driven Full Stack Web Dev
+Page 4
+# .env.example (committed to Git)
+DATABASE_URL=postgresql://...
+JWT_SECRET=your-secret-here
+SUPABASE_URL=https://...
+SUPABASE_ANON_KEY=eyJ...
+# .gitignore
+.env
+.env.local
+.env.production
+7. Your Quest: Deploy a Full-Stack App
+ BOSS FIGHT
+BOSS FIGHT: Deploy a full-stack hunter guild app:
+1. Frontend on Vercel (Next.js)
+2. Backend on Railway or Render
+3. Database on Supabase or Neon
+4. Connect custom domain with SSL
+5. Set up GitHub Actions for CI/CD
+ SYSTEM NOTIFICATION
+QUEST COMPLETE: Deployment Mastery
++200 Developer XP
+Skill Unlocked: Deployment Mastery
+Rank: S → S+
+New Title: "Deployer"
+Your app is now live.
+The next Gate awaits: Shell Scripting.
+Hosting & Deployment: The Battlefield AI-Driven Full Stack Web Dev
+Page 5
+References & Official Sources
+1. Vercel Documentation
+https://vercel.com/docs
+2. Railway Documentation
+https://docs.railway.app/
+3. Render Documentation
+https://render.com/docs
+4. DigitalOcean Tutorials
+https://www.digitalocean.com/docs
+5. AWS Free Tier
+https://aws.amazon.com/free/
+Shell Scripting:
+Automation Power
+Arc 3: Demon Slayer Corps — Gate 16 of 46
+Rank: S → S+ · +150 XP · Skill: Automation
+The Developer System · Solo Leveling Style · All Content Verified Against Official Docs
+Shell Scripting: Automation Power AI-Driven Full Stack Web Dev
+Page 2
+Table of Contents
+1. The Automation — Shell Scripting Unveiled
+2. What is Shell Scripting?
+3. Variables & Input
+4. Conditionals & Loops
+5. Functions
+6. File Operations in Scripts
+7. Real-World Automation Scripts
+8. Cron Jobs — Scheduled Tasks
+9. Your Quest: Build Automation Scripts
+ THE SYSTEM SAYS
+"A true slayer automates repetitive battles. Shell scripting lets you automate server tasks,
+deployments, backups, and monitoring — turning hours of work into seconds." — The Developer
+System
+1. The Automation — Shell Scripting Unveiled
+ SYSTEM NOTIFICATION
+NEW QUEST AVAILABLE
+Quest: Master Shell Scripting
+Reward: +150 Developer XP
+Rank Required: S
+Skill to Unlock: Automation
+Proceed? (Y/N)
+2. What is Shell Scripting?
+Shell scripts are text files containing commands that the shell (bash, zsh) executes sequentially. They
+automate repetitive tasks.
+#!/bin/bash
+# deploy.sh — Deploy script
+echo "Starting deployment..."
+git pull origin main
+npm install
+npm run build
+pm2 restart hunter-api
+echo "Deployment complete!"
+3. Variables & Input
+Shell Scripting: Automation Power AI-Driven Full Stack Web Dev
+Page 3
+#!/bin/bash
+# Variables
+NAME="Sung Jin-Woo"
+LEVEL=99
+echo "Hunter: $NAME, Level: $LEVEL"
+# Read input
+read -p "Enter deployment target: " TARGET
+# Command substitution
+DATE=$(date +%Y-%m-%d)
+FILES=$(ls *.js | wc -l)
+# Environment variables
+export NODE_ENV=production
+echo "Running in $NODE_ENV mode"
+4. Conditionals & Loops
+#!/bin/bash
+# If statement
+if [ "$NODE_ENV" = "production" ]; then
+echo "Running in production"
+else
+echo "Running in development"
+fi
+# For loop
+for file in *.js; do
+echo "Processing $file"
+done
+# While loop
+COUNT=0
+while [ $COUNT -lt 5 ]; do
+echo "Attempt $COUNT"
+COUNT=$((COUNT + 1))
+done
+5. Functions
+#!/bin/bash
+deploy() {
+echo "Deploying to $1..."
+git push origin $1
+echo "Deployed to $1"
+}
+backup() {
+DATE=$(date +%Y%m%d_%H%M%S)
+tar -czf "backup_$DATE.tar.gz" ./data
+echo "Backup created: backup_$DATE.tar.gz"
+}
+# Call functions
+deploy "main"
+backup
+6. Real-World Automation Scripts
+Shell Scripting: Automation Power AI-Driven Full Stack Web Dev
+Page 4
+#!/bin/bash
+# backup-db.sh — Database backup
+BACKUP_DIR="/backups"
+DATE=$(date +%Y%m%d_%H%M%S)
+FILENAME="db_backup_$DATE.sql"
+pg_dump -U postgres hunter_db > "$BACKUP_DIR/$FILENAME"
+# Keep only last 7 backups
+cd $BACKUP_DIR
+ls -t db_backup_*.sql | tail -n +8 | xargs rm -f
+echo "Backup complete: $FILENAME"
+7. Cron Jobs — Scheduled Tasks
+# Edit crontab
+crontab -e
+# Format:
+# minute hour day month day-of-week command
+# Run backup every day at 2 AM
+0 2 * * * /home/user/scripts/backup-db.sh
+# Run cleanup every Sunday at midnight
+0 0 * * 0 /home/user/scripts/cleanup.sh
+# Check cron logs
+grep CRON /var/log/syslog
+8. Your Quest: Build Automation Scripts
+ BOSS FIGHT
+BOSS FIGHT: Create these automation scripts:
+1. deploy.sh — Pull code, install deps, build, restart server
+2. backup.sh — Backup database with timestamp
+3. monitor.sh — Check if server is running, restart if not
+4. setup.sh — Install Node.js, PM2, Nginx on fresh server
+ SYSTEM NOTIFICATION
+QUEST COMPLETE: Shell Scripting Mastery
++150 Developer XP
+Skill Unlocked: Automation
+Rank: S → S+
+New Title: "Automation Mage"
+Repetitive tasks are now your slaves.
+The next Arc awaits: The Monarchs.
+Shell Scripting: Automation Power AI-Driven Full Stack Web Dev
+Page 5
+References & Official Sources
+1. GNU Bash Manual
+https://www.gnu.org/software/bash/manual/
+2. Shell Scripting Tutorial
+https://www.shellscript.sh/
+3. Crontab Guru
+https://crontab.guru/
+4. Advanced Bash-Scripting Guide
+https://tldp.org/LDP/abs/html/
+Cloudflare:
+The Shield
+Arc 3: Demon Slayer Corps — Gate 17 of 46
+Rank: S → S+ · +150 XP · Skill: Edge Computing
+The Developer System · Solo Leveling Style · All Content Verified Against Official Docs
+Cloudflare: The Shield AI-Driven Full Stack Web Dev
+Page 2
+Table of Contents
+1. The Shield — Cloudflare Unveiled
+2. What is Cloudflare?
+3. CDN & Caching
+4. DDoS Protection & Security
+5. Workers — Edge Computing
+6. Pages — Static Site Hosting
+7. SSL/TLS & DNS Management
+8. Analytics & Performance
+9. Your Quest: Cloudflare Setup
+ THE SYSTEM SAYS
+"Cloudflare is the shield that protects your kingdom. It caches your content, blocks attacks, and
+delivers your website at lightspeed to every corner of the world." — The Developer System
+1. The Shield — Cloudflare Unveiled
+ SYSTEM NOTIFICATION
+NEW QUEST AVAILABLE
+Quest: Master Cloudflare Platform
+Reward: +150 Developer XP
+Rank Required: S
+Skill to Unlock: Edge Computing
+Proceed? (Y/N)
+2. What is Cloudflare?
+Cloudflare is a web infrastructure and security company that provides CDN, DDoS protection, DNS
+services, and edge computing (Workers).
+Service Description Free Tier
+CDN Global content caching Yes
+DDoS Protection Mitigates DDoS attacks Yes
+DNS Authoritative DNS hosting Yes
+SSL/TLS Free universal SSL Yes
+Workers Serverless edge functions Yes (limited)
+Pages Static site hosting Yes (unlimited)
+R2 Object Storage S3-compatible storage Yes (10GB)
+3. CDN & Caching
+Cloudflare: The Shield AI-Driven Full Stack Web Dev
+Page 3
+# Cache Rules (Cloudflare Dashboard)
+1. Browser Cache TTL: 4 hours
+2. Edge Cache TTL: respect existing headers
+3. Cache Everything rule for /assets/*
+# Page Rules
+URL: example.com/assets/*
+Setting: Cache Level — Cache Everything
+Edge Cache TTL: 1 month
+# Purge cache
+curl -X POST "https://api.cloudflare.com/client/v4/zones/ZONE_ID/purge_cache" \
+-H "Authorization: Bearer API_TOKEN" \
+--data '{"purge_everything":true}'
+4. DDoS Protection & Security
+Security Feature Description
+DDoS Mitigation Automatic detection and mitigation
+WAF Web Application Firewall rules
+Rate Limiting Throttle abusive IPs
+Bot Management Identify and block bots
+Challenge Pages CAPTCHA for suspicious traffic
+5. Workers — Edge Computing
+// worker.js — Runs on Cloudflare edge (ES module syntax)
+export default {
+async fetch(request) {
+const url = new URL(request.url);
+if (url.pathname === "/api/hunters") {
+const data = await fetch("https://api.example.com/hunters", {
+headers: request.headers
+});
+return new Response(data.body, {
+headers: { "Content-Type": "application/json" }
+});
+}
+return fetch(request);
+}
+}
+6. Pages — Static Site Hosting
+Cloudflare: The Shield AI-Driven Full Stack Web Dev
+Page 4
+# Deploy with Wrangler CLI
+npm i -g wrangler
+# Create new Pages project
+wrangler pages project create my-site
+# Deploy
+wrangler pages deploy ./dist --project-name my-site
+# Connect to GitHub for auto-deploy
+# 1. Go to Cloudflare Pages dashboard
+# 2. Connect your GitHub repo
+# 3. Set build command: npm run build
+# 4. Set build output: .next/static
+7. Your Quest: Cloudflare Setup
+ BOSS FIGHT
+BOSS FIGHT: Complete Cloudflare setup:
+1. Add your domain to Cloudflare
+2. Enable CDN proxy for all web traffic
+3. Configure caching rules for static assets
+4. Deploy a simple Worker function
+5. Deploy a static site on Pages
+ SYSTEM NOTIFICATION
+QUEST COMPLETE: Cloudflare Mastery
++150 Developer XP
+Skill Unlocked: Edge Computing
+Rank: S → S+
+New Title: "Shield Bearer"
+Your kingdom is now protected.
+The next Arc awaits: The Monarchs.
+Cloudflare: The Shield AI-Driven Full Stack Web Dev
+Page 5
+References & Official Sources
+1. Cloudflare Documentation
+https://developers.cloudflare.com/
+2. Cloudflare Workers Docs
+https://developers.cloudflare.com/workers/
+3. Cloudflare Pages Docs
+https://developers.cloudflare.com/pages/
+4. Cloudflare Learning Center
+https://www.cloudflare.com/learning/
+Python: The
+Second Language
+Arc 4: The Monarchs — Gate 18 of 46
+Rank: S+ → SS · +200 XP · Skill: Multi-Language Ma
+stery
+The Developer System · Solo Leveling Style · All Content Verified Against Official Docs
+Python: The Second Language AI-Driven Full Stack Web Dev
+Page 2
+Table of Contents
+1. The Second Language — Python Unveiled
+2. Why Python?
+3. Variables & Data Types
+4. Control Flow
+5. Functions & Lambda
+6. Lists, Dicts, Sets
+7. File Handling
+8. Error Handling
+9. Python for Web — FastAPI
+10. Your Quest: Python Automation
+ THE SYSTEM SAYS
+"JavaScript is your primary weapon. Python is your secondary — equally powerful, with its own
+strengths. Master both, and no battle is beyond you." — The System
+1. The Second Language — Python Unveiled
+ SYSTEM NOTIFICATION
+NEW QUEST AVAILABLE
+Quest: Master Python Programming
+Reward: +200 Developer XP
+Rank Required: S+
+Skill to Unlock: Multi-Language Mastery
+Proceed? (Y/N)
+2. Why Python?
+Use Case Why Python
+AI/ML TensorFlow, PyTorch, scikit-learn
+Data Science Pandas, NumPy, Matplotlib
+Automation Scripting, web scraping, bots
+Web Backend Django, Flask, FastAPI
+DevOps Ansible, Salt, cloud SDKs
+Education Readable syntax, gentle learning curve
+3. Variables & Data Types
+Python: The Second Language AI-Driven Full Stack Web Dev
+Page 3
+# Dynamic typing
+name = "Sung Jin-Woo" # str
+level = 99 # int
+power = 99.9 # float
+is_shadow = True # bool
+skills = None # NoneType
+# Collections
+inventory = ["sword", "shield", "potion"] # list
+stats = {"hp": 100, "mp": 50} # dict
+unique_skills = {"shadow", "ruler"} # set
+coordinates = (10, 20) # tuple
+4. Control Flow
+# If/elif/else
+if level >= 90:
+rank = "S"
+elif level >= 70:
+rank = "A"
+else:
+rank = "B"
+# For loop
+for skill in skills:
+print(f"Skill: {skill}")
+# While loop
+count = 0
+while count < 5:
+print(f"Attack {count + 1}")
+count += 1
+# List comprehension
+powers = [s["power"] for s in skills if s["power"] > 50]
+5. Functions & Lambda
+# Function
+def calculate_damage(base, multiplier=1.0):
+return base * multiplier
+# Lambda
+multiply = lambda x, y: x * y
+# Map/filter/reduce
+from functools import reduce
+levels = [10, 20, 30, 40, 50]
+doubled = list(map(lambda x: x * 2, levels))
+evens = list(filter(lambda x: x % 2 == 0, levels))
+total = reduce(lambda a, b: a + b, levels)
+6. File Handling
+Python: The Second Language AI-Driven Full Stack Web Dev
+Page 4
+# Read file
+with open("hunters.json", "r") as f:
+data = json.load(f)
+# Write file
+with open("log.txt", "w") as f:
+f.write("Shadow army deployed\n")
+# Append
+with open("log.txt", "a") as f:
+f.write("New entry\n")
+7. Error Handling
+try:
+result = 10 / 0
+except ZeroDivisionError as e:
+print(f"Error: {e}")
+except Exception as e:
+print(f"Unexpected: {e}")
+finally:
+print("Cleanup here")
+8. Python for Web — FastAPI
+from fastapi import FastAPI
+from pydantic import BaseModel
+app = FastAPI()
+class Hunter(BaseModel):
+name: str
+level: int
+rank: str
+@app.get("/hunters")
+async def get_hunters():
+return [{"name": "Jin-Woo", "level": 99}]
+@app.post("/hunters")
+async def create_hunter(hunter: Hunter):
+return {"message": f"Created {hunter.name}"}
+9. Your Quest: Python Automation
+ BOSS FIGHT
+BOSS FIGHT: Build Python automation:
+1. Script to rename files in bulk
+2. Web scraper using requests + BeautifulSoup
+3. FastAPI endpoint that returns hunter data
+4. Data processing script using Pandas
+Python: The Second Language AI-Driven Full Stack Web Dev
+Page 5
+ SYSTEM NOTIFICATION
+QUEST COMPLETE: Python Mastery
++200 Developer XP
+Skill Unlocked: Multi-Language Mastery
+Rank: S+ → SS
+New Title: "Dual Wielder"
+Two languages now flow through your veins.
+The next Gate awaits: OOP.
+Python: The Second Language AI-Driven Full Stack Web Dev
+Page 6
+References & Official Sources
+1. Python Official Documentation
+https://docs.python.org/3/
+2. Python Tutorial
+https://docs.python.org/3/tutorial/
+3. FastAPI Documentation
+https://fastapi.tiangolo.com/
+4. Real Python
+https://realpython.com/
+Object-Oriented Programming:
+The Monarch's Mind
+Arc 4: The Monarchs — Gate 19 of 46
+Rank: SS → SS+ · +250 XP · Skill: Architectural Th
+inking
+The Developer System · Solo Leveling Style · All Content Verified Against Official Docs
+Object-Oriented Programming: The Monarch's Mind AI-Driven Full Stack Web Dev
+Page 2
+Table of Contents
+1. The Monarch's Mind — OOP Unveiled
+2. What is OOP?
+3. Classes & Objects
+4. Encapsulation
+5. Inheritance
+6. Polymorphism
+7. Abstraction
+8. SOLID Principles
+9. Your Quest: Build an OOP System
+ THE SYSTEM SAYS
+"OOP is how the Monarchs think. Each entity is an object with properties and behaviors. Classes are
+blueprints. Objects are the real thing. Master this, and you think like a ruler." — The System
+1. The Monarch's Mind — OOP Unveiled
+ SYSTEM NOTIFICATION
+NEW QUEST AVAILABLE
+Quest: Master Object-Oriented Programming
+Reward: +250 Developer XP
+Rank Required: SS
+Skill to Unlock: Architectural Thinking
+Proceed? (Y/N)
+2. What is OOP?
+Pillar Description Real-World Analogy
+Encapsulation Bundling data with methods A car: engine hidden, steering wheel
+exposed
+Inheritance Reuse code from parent classes A child inherits traits from parents
+Polymorphism Same method, different behavior A weapon that changes form
+Abstraction Hide complexity, show essentials A TV remote: you press buttons, not
+circuits
+3. Classes & Objects
+Object-Oriented Programming: The Monarch's Mind AI-Driven Full Stack Web Dev
+Page 3
+class Hunter:
+def __init__(self, name, level, rank):
+self.name = name
+self.level = level
+self.rank = rank
+self._xp = 0 # protected
+def fight(self, damage):
+self._xp += damage
+return f"{self.name} dealt {damage} damage!"
+def __str__(self):
+return f"{self.name} (Lv.{self.level} {self.rank}-Rank)"
+# Create objects
+jin_woo = Hunter("Sung Jin-Woo", 99, "S")
+print(jin_woo) # Sung Jin-Woo (Lv.99 S-Rank)
+print(jin_woo.fight(100))
+4. Encapsulation
+class Hunter:
+def __init__(self, name, level):
+self.__name = name # private
+self._level = level # protected
+self.xp = 0 # public
+@property
+def name(self):
+return self.__name
+@name.setter
+def name(self, value):
+if not value:
+raise ValueError("Name cannot be empty")
+self.__name = value
+5. Inheritance
+class Hunter:
+def __init__(self, name, level):
+self.name = name
+self.level = level
+def fight(self):
+return f"{self.name} attacks!"
+class ShadowHunter(Hunter):
+def __init__(self, name, level, shadows):
+super().__init__(name, level)
+self.shadows = shadows
+def summon(self):
+return f"{self.name} summons {len(self.shadows)} shadows!"
+jin_woo = ShadowHunter("Jin-Woo", 99, ["Beru", "Igris"])
+print(jin_woo.fight()) # inherited
+print(jin_woo.summon()) # own method
+6. Polymorphism
+Object-Oriented Programming: The Monarch's Mind AI-Driven Full Stack Web Dev
+Page 4
+class Attack:
+def execute(self):
+raise NotImplementedError
+class MeleeAttack(Attack):
+def execute(self):
+return "Slash!"
+class RangedAttack(Attack):
+def execute(self):
+return "Arrow fired!"
+class MagicAttack(Attack):
+def execute(self):
+return "Fireball launched!"
+# Same method, different behavior
+attacks = [MeleeAttack(), RangedAttack(), MagicAttack()]
+for attack in attacks:
+print(attack.execute())
+7. Abstraction
+from abc import ABC, abstractmethod
+class Character(ABC):
+@abstractmethod
+def attack(self):
+pass
+@abstractmethod
+def defend(self):
+pass
+class Hunter(Character):
+def attack(self):
+return "Sword slash!"
+def defend(self):
+return "Shield block!"
+# Cannot instantiate abstract class
+# char = Character() # ERROR
+hunter = Hunter() # OK
+8. SOLID Principles
+Principle Rule Example
+S - Single Responsibility One class, one job Hunter class manages hunter data only
+O - Open/Closed Open for extension, closed for
+modification
+Add new attack types without changing
+existing code
+L - Liskov Substitution Subtypes must be substitutable ShadowHunter can replace Hunter
+everywhere
+I - Interface Segregation Small, specific interfaces Separate Attack, Defeat, Heal interfaces
+D - Dependency Inversion Depend on abstractions Use interface, not concrete
+implementation
+9. Your Quest: Build an OOP System
+Object-Oriented Programming: The Monarch's Mind AI-Driven Full Stack Web Dev
+Page 5
+ BOSS FIGHT
+BOSS FIGHT: Design an OOP system for a game:
+1. Character base class with abstract methods
+2. Hunter and Monster subclasses
+3. Weapon classes with polymorphism
+4. Use SOLID principles throughout
+ SYSTEM NOTIFICATION
+QUEST COMPLETE: OOP Mastery
++250 Developer XP
+Skill Unlocked: Architectural Thinking
+Rank: SS → SS+
+New Title: "Architect"
+You now think in objects.
+The next Gate awaits: DSA.
+Object-Oriented Programming: The Monarch's Mind AI-Driven Full Stack Web Dev
+Page 6
+References & Official Sources
+1. Python OOP Documentation
+https://docs.python.org/3/tutorial/classes.html
+2. SOLID Principles (Wikipedia)
+https://en.wikipedia.org/wiki/SOLID
